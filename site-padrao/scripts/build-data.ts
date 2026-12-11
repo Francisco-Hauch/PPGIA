@@ -36,7 +36,7 @@ export function buildData(opts: { schema: string; seedDir: string; publicDir: st
     try {
       db.exec(fs.readFileSync(path.join(opts.seedDir, file), "utf8"));
     } catch (e) {
-      throw new Error(`${file}: ${(e as Error).message}`);
+      throw new Error(`${file}: ${(e as Error).message}`, { cause: e });
     }
   }
 

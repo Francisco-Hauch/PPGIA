@@ -9,7 +9,8 @@
     "test": "vitest run",
     "typecheck": "react-router typegen && tsc --noEmit",
     "lint": "eslint .",
-    "data": "tsx scripts/build-data.ts"
+    "data": "tsx scripts/build-data.ts",
+    "pretest": "npm run data --silent"
   },
   "dependencies": {
     "@react-router/node": "^8.5.4",
