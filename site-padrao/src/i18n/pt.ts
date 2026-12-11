@@ -19,6 +19,7 @@ export const pt = {
   "home.fotoLab": "Foto do laboratório / equipe",
   "home.fotoEquipe": "Foto da equipe",
   "home.noticias": "Notícias",
+  "home.imagemNoticia": "Imagem da notícia",
   "home.noticiasTitulo": "O que está acontecendo no grupo",
   "home.todasNoticias": "Todas as notícias",
   "home.lerNoticia": "Ler notícia",

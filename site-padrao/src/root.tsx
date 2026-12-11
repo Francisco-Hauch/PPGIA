@@ -10,6 +10,7 @@ import "@fontsource/jetbrains-mono/500.css";
 import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/design.css";
+import "./styles/pages.css";
 import type { Route } from "./+types/root";
 import NotFound from "./routes/not-found";
 

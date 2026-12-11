@@ -560,7 +560,7 @@
    "resumo_en": "A robotic arm controlled from afar. It already serves coffee, but still spills half of it.",
    "descricao_pt": "O projeto estuda como controlar um robô a distância quando a rede atrasa de forma imprevisível. A página reúne os artigos, o código de cada aluno e os dados gerados. [Descrição real do projeto, em português e inglês.]",
    "descricao_en": "The project studies how to control a robot remotely when the network lags unpredictably. This page gathers the papers, each student's code and the data produced. [Real project description, in Portuguese and English.]",
-   "imagem": null,
+   "imagem": "img/projetos/teleoperacao.svg",
    "status": "andamento",
    "linha_id": 1,
    "ano_inicio": 2024,
@@ -576,7 +576,7 @@
    "resumo_en": "Flies between shelves looking for the paper you forgot to cite.",
    "descricao_pt": "Um drone que voa entre as estantes procurando aquele artigo que você esqueceu de citar. Entrega o PDF e já traz o BibTeX.",
    "descricao_en": "A drone that flies between shelves looking for the paper you forgot to cite. It delivers the PDF with the BibTeX attached.",
-   "imagem": null,
+   "imagem": "img/projetos/drone-bibliotecario.svg",
    "status": "andamento",
    "linha_id": 2,
    "ano_inicio": 2025,
@@ -592,7 +592,7 @@
    "resumo_en": "Maps the lab with a laser and finds the coordinator's lost mug.",
    "descricao_pt": "Um robô móvel que mapeia o laboratório inteiro com laser e sempre encontra a caneca perdida da coordenação.",
    "descricao_en": "A mobile robot that maps the whole lab with a laser and always finds the coordinator's lost mug.",
-   "imagem": null,
+   "imagem": "img/projetos/robo-cata-canecas.svg",
    "status": "concluido",
    "linha_id": 3,
    "ano_inicio": 2023,
@@ -1054,7 +1054,7 @@
    "titulo_en": "Mug-Finder Robot finds 47 mugs in one semester",
    "resumo_pt": "O recorde anterior era 12. A coordenação agradece e pede que ninguém esconda mais canecas no armário.",
    "resumo_en": "The previous record was 12. The coordinator is grateful and asks that nobody hide more mugs in the cabinet.",
-   "imagem": null,
+   "imagem": "img/projetos/robo-cata-canecas.svg",
    "url": null
   },
   {
@@ -1067,7 +1067,7 @@
    "titulo_en": "Teleoperation paper accepted in a journal",
    "resumo_pt": "Leo e Eduardo mostram como servir café a distância derramando metade — o que, segundo eles, já é um avanço.",
    "resumo_en": "Leo and Eduardo show how to serve coffee remotely spilling only half — which, they say, is already progress.",
-   "imagem": null,
+   "imagem": "img/projetos/teleoperacao.svg",
    "url": null
   },
   {
@@ -1080,7 +1080,7 @@
    "titulo_en": "Group welcomes four new undergraduate researchers",
    "resumo_pt": "As boas-vindas incluíram um tour pelo laboratório guiado pelo Drone Bibliotecário.",
    "resumo_en": "The welcome included a lab tour guided by the Librarian Drone.",
-   "imagem": null,
+   "imagem": "img/projetos/drone-bibliotecario.svg",
    "url": null
   }
  ],

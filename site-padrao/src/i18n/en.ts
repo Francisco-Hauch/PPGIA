@@ -21,6 +21,7 @@ export const en: Record<DictKey, string> = {
   "home.fotoLab": "Lab / team photo",
   "home.fotoEquipe": "Team photo",
   "home.noticias": "News",
+  "home.imagemNoticia": "News image",
   "home.noticiasTitulo": "What is happening in the group",
   "home.todasNoticias": "All news",
   "home.lerNoticia": "Read more",
