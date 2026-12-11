@@ -1,0 +1,1131 @@
+{
+ "grupo": {
+  "id": 1,
+  "sigla": "[SIGLA]",
+  "nome_pt": "[Nome do Grupo de Pesquisa]",
+  "nome_en": "[Research Group Name]",
+  "universidade": "[Universidade]",
+  "departamento": "[Departamento]",
+  "programa": "[Programa]",
+  "email": "[e-mail de contato]",
+  "sala": "[Sala / laboratório]",
+  "ano_fundacao": 2015,
+  "github_url": "https://github.com/[org]",
+  "atualizado_pt": "[semestre]",
+  "atualizado_en": "[semester]",
+  "tagline_pt": "[Uma frase que diz o que o grupo faz e para quem — texto a definir pelo comitê.]",
+  "tagline_en": "[One sentence on what the group does and for whom — to be written by the committee.]",
+  "sobre_pt": "[Dois ou três parágrafos sobre o grupo: quando surgiu, quem coordena, que problemas estuda e com quem trabalha. Texto em português e inglês, definido pelo comitê.]",
+  "sobre_en": "[Two or three paragraphs about the group: when it started, who leads it, which problems it studies and who it works with. Text in Portuguese and English, written by the committee.]",
+  "missao_pt": "[Missão do grupo em uma ou duas frases — texto a definir pelo comitê, em português e inglês.]",
+  "missao_en": "[The group's mission in one or two sentences — to be written by the committee, in Portuguese and English.]",
+  "palavras_chave_pt": "[palavra], [palavra], [palavra]",
+  "palavras_chave_en": "[keyword], [keyword], [keyword]",
+  "foto_hero": null,
+  "foto_equipe": null
+ },
+ "linhas_pesquisa": [
+  {
+   "id": 1,
+   "slug": "robotica",
+   "titulo_pt": "Robótica",
+   "titulo_en": "Robotics",
+   "descricao_pt": "[Descrição curta da linha de pesquisa.]",
+   "descricao_en": "[Short description of the research line.]",
+   "ordem": 1
+  },
+  {
+   "id": 2,
+   "slug": "visao-computacional",
+   "titulo_pt": "Visão computacional",
+   "titulo_en": "Computer vision",
+   "descricao_pt": "[Descrição curta da linha de pesquisa.]",
+   "descricao_en": "[Short description of the research line.]",
+   "ordem": 2
+  },
+  {
+   "id": 3,
+   "slug": "navegacao",
+   "titulo_pt": "Navegação",
+   "titulo_en": "Navigation",
+   "descricao_pt": "[Descrição curta da linha de pesquisa.]",
+   "descricao_en": "[Short description of the research line.]",
+   "ordem": 3
+  }
+ ],
+ "pesquisadores": [
+  {
+   "id": 1,
+   "slug": "coordenacao",
+   "nome": "[Nome da coordenação]",
+   "foto": null,
+   "email": "[e-mail]",
+   "lattes": "http://lattes.cnpq.br/",
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio da coordenação.]",
+   "bio_en": "[Coordinator bio.]",
+   "linha_id": 1,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 2,
+   "slug": "ana-exemplo",
+   "nome": "Ana Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 2,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 3,
+   "slug": "bruno-exemplo",
+   "nome": "Bruno Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 1,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 4,
+   "slug": "carla-exemplo",
+   "nome": "Carla Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 3,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 5,
+   "slug": "leo-exemplo",
+   "nome": "Leo Exemplo",
+   "foto": null,
+   "email": "leo@[universidade].br",
+   "lattes": "http://lattes.cnpq.br/",
+   "orcid": "https://orcid.org/",
+   "github": "https://github.com/",
+   "scholar": "https://scholar.google.com/",
+   "bio_pt": "Leo é aluno de mestrado e passa os dias tentando ensinar um braço robótico a servir café sem derramar. Antes disso, fez PIBIC contando livros em estantes com visão computacional. [Bio real em português e inglês, enviada pela pessoa.]",
+   "bio_en": "Leo is a master's student who spends his days teaching a robotic arm to serve coffee without spilling it. Before that, his undergraduate research counted books on shelves with computer vision. [Real bio in Portuguese and English, sent by the person.]",
+   "linha_id": 1,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 6,
+   "slug": "eduardo-exemplo",
+   "nome": "Eduardo Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": "http://lattes.cnpq.br/",
+   "orcid": null,
+   "github": "https://github.com/",
+   "scholar": null,
+   "bio_pt": "Eduardo pesquisa controle compartilhado com retorno háptico. [Bio real.]",
+   "bio_en": "Eduardo researches shared control with haptic feedback. [Real bio.]",
+   "linha_id": 1,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 7,
+   "slug": "edvaldo-exemplo",
+   "nome": "Edvaldo Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 2,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 8,
+   "slug": "diego-exemplo",
+   "nome": "Diego Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 3,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 9,
+   "slug": "luiz-exemplo",
+   "nome": "Luiz Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 2,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 10,
+   "slug": "elisa-exemplo",
+   "nome": "Elisa Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 1,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 11,
+   "slug": "felipe-exemplo",
+   "nome": "Felipe Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 2,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 12,
+   "slug": "gabi-exemplo",
+   "nome": "Gabi Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio real enviada pela pessoa.]",
+   "bio_en": "[Bio sent by the person.]",
+   "linha_id": 3,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 13,
+   "slug": "joana-exemplo",
+   "nome": "Joana Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 2,
+   "destino_pt": "Doutorado em [Universidade no exterior]",
+   "destino_en": "PhD at [University abroad]"
+  },
+  {
+   "id": 14,
+   "slug": "marcos-exemplo",
+   "nome": "Marcos Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 1,
+   "destino_pt": "Engenheiro de robótica em [Empresa]",
+   "destino_en": "Robotics engineer at [Company]"
+  },
+  {
+   "id": 15,
+   "slug": "paula-exemplo",
+   "nome": "Paula Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 3,
+   "destino_pt": "Mestrado em [Outra universidade]",
+   "destino_en": "Master's at [Another university]"
+  },
+  {
+   "id": 16,
+   "slug": "fulano-exemplo",
+   "nome": "Fulano Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 2,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 17,
+   "slug": "ciclana-exemplo",
+   "nome": "Ciclana Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 2,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 18,
+   "slug": "beltrano-exemplo",
+   "nome": "Beltrano Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 3,
+   "destino_pt": null,
+   "destino_en": null
+  },
+  {
+   "id": 19,
+   "slug": "fulana-exemplo",
+   "nome": "Fulana Exemplo",
+   "foto": null,
+   "email": null,
+   "lattes": null,
+   "orcid": null,
+   "github": null,
+   "scholar": null,
+   "bio_pt": "[Bio.]",
+   "bio_en": "[Bio.]",
+   "linha_id": 3,
+   "destino_pt": null,
+   "destino_en": null
+  }
+ ],
+ "vinculos": [
+  {
+   "id": 1,
+   "pesquisador_id": 1,
+   "nivel": "coordenacao",
+   "ano_entrada": 2015,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 2,
+   "pesquisador_id": 2,
+   "nivel": "doutorado",
+   "ano_entrada": 2023,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 3,
+   "pesquisador_id": 3,
+   "nivel": "doutorado",
+   "ano_entrada": 2024,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 4,
+   "pesquisador_id": 4,
+   "nivel": "doutorado",
+   "ano_entrada": 2025,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 5,
+   "pesquisador_id": 5,
+   "nivel": "pibic",
+   "ano_entrada": 2022,
+   "ano_saida": 2023,
+   "descricao_pt": "Iniciação científica em visão computacional, orientada por [Coordenação].",
+   "descricao_en": "Undergraduate research in computer vision, advised by [Coordinator]."
+  },
+  {
+   "id": 6,
+   "pesquisador_id": 5,
+   "nivel": "mestrado",
+   "ano_entrada": 2024,
+   "ano_saida": null,
+   "descricao_pt": "Pesquisa em teleoperação com latência variável. Projeto Teleoperação.",
+   "descricao_en": "Research on teleoperation under variable latency. Teleoperation project."
+  },
+  {
+   "id": 7,
+   "pesquisador_id": 6,
+   "nivel": "mestrado",
+   "ano_entrada": 2024,
+   "ano_saida": null,
+   "descricao_pt": "Pesquisa em teleoperação com retorno háptico.",
+   "descricao_en": "Research on teleoperation with haptic feedback."
+  },
+  {
+   "id": 8,
+   "pesquisador_id": 7,
+   "nivel": "mestrado",
+   "ano_entrada": 2025,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 9,
+   "pesquisador_id": 8,
+   "nivel": "mestrado",
+   "ano_entrada": 2025,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 10,
+   "pesquisador_id": 9,
+   "nivel": "pibic",
+   "ano_entrada": 2025,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 11,
+   "pesquisador_id": 10,
+   "nivel": "pibic",
+   "ano_entrada": 2026,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 12,
+   "pesquisador_id": 11,
+   "nivel": "pibic",
+   "ano_entrada": 2026,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 13,
+   "pesquisador_id": 12,
+   "nivel": "pibic",
+   "ano_entrada": 2026,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 14,
+   "pesquisador_id": 13,
+   "nivel": "pibic",
+   "ano_entrada": 2020,
+   "ano_saida": 2021,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 15,
+   "pesquisador_id": 13,
+   "nivel": "mestrado",
+   "ano_entrada": 2022,
+   "ano_saida": 2023,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 16,
+   "pesquisador_id": 14,
+   "nivel": "mestrado",
+   "ano_entrada": 2021,
+   "ano_saida": 2023,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 17,
+   "pesquisador_id": 15,
+   "nivel": "pibic",
+   "ano_entrada": 2022,
+   "ano_saida": 2023,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 18,
+   "pesquisador_id": 16,
+   "nivel": "colaborador",
+   "ano_entrada": 2024,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 19,
+   "pesquisador_id": 17,
+   "nivel": "colaborador",
+   "ano_entrada": 2024,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 20,
+   "pesquisador_id": 18,
+   "nivel": "colaborador",
+   "ano_entrada": 2023,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  },
+  {
+   "id": 21,
+   "pesquisador_id": 19,
+   "nivel": "colaborador",
+   "ano_entrada": 2023,
+   "ano_saida": null,
+   "descricao_pt": null,
+   "descricao_en": null
+  }
+ ],
+ "projetos": [
+  {
+   "id": 1,
+   "slug": "teleoperacao",
+   "titulo_pt": "Teleoperação",
+   "titulo_en": "Teleoperation",
+   "resumo_pt": "Braço robótico controlado à distância. Já serve café, mas ainda derrama metade.",
+   "resumo_en": "A robotic arm controlled from afar. It already serves coffee, but still spills half of it.",
+   "descricao_pt": "O projeto estuda como controlar um robô a distância quando a rede atrasa de forma imprevisível. A página reúne os artigos, o código de cada aluno e os dados gerados. [Descrição real do projeto, em português e inglês.]",
+   "descricao_en": "The project studies how to control a robot remotely when the network lags unpredictably. This page gathers the papers, each student's code and the data produced. [Real project description, in Portuguese and English.]",
+   "imagem": "img/projetos/teleoperacao.svg",
+   "status": "andamento",
+   "linha_id": 1,
+   "ano_inicio": 2024,
+   "destaque": 1,
+   "ordem": 1
+  },
+  {
+   "id": 2,
+   "slug": "drone-bibliotecario",
+   "titulo_pt": "Drone Bibliotecário",
+   "titulo_en": "Librarian Drone",
+   "resumo_pt": "Voa entre as estantes procurando o artigo que você esqueceu de citar.",
+   "resumo_en": "Flies between shelves looking for the paper you forgot to cite.",
+   "descricao_pt": "Um drone que voa entre as estantes procurando aquele artigo que você esqueceu de citar. Entrega o PDF e já traz o BibTeX.",
+   "descricao_en": "A drone that flies between shelves looking for the paper you forgot to cite. It delivers the PDF with the BibTeX attached.",
+   "imagem": "img/projetos/drone-bibliotecario.svg",
+   "status": "andamento",
+   "linha_id": 2,
+   "ano_inicio": 2025,
+   "destaque": 1,
+   "ordem": 2
+  },
+  {
+   "id": 3,
+   "slug": "robo-cata-canecas",
+   "titulo_pt": "Robô Cata-Canecas",
+   "titulo_en": "Mug-Finder Robot",
+   "resumo_pt": "Mapeia o laboratório com laser e acha a caneca perdida da coordenação.",
+   "resumo_en": "Maps the lab with a laser and finds the coordinator's lost mug.",
+   "descricao_pt": "Um robô móvel que mapeia o laboratório inteiro com laser e sempre encontra a caneca perdida da coordenação.",
+   "descricao_en": "A mobile robot that maps the whole lab with a laser and always finds the coordinator's lost mug.",
+   "imagem": "img/projetos/robo-cata-canecas.svg",
+   "status": "concluido",
+   "linha_id": 3,
+   "ano_inicio": 2023,
+   "destaque": 1,
+   "ordem": 3
+  },
+  {
+   "id": 4,
+   "slug": "projeto-4",
+   "titulo_pt": "[Projeto 4]",
+   "titulo_en": "[Project 4]",
+   "resumo_pt": "[Resumo do projeto em uma ou duas frases.]",
+   "resumo_en": "[Project summary in one or two sentences.]",
+   "descricao_pt": null,
+   "descricao_en": null,
+   "imagem": null,
+   "status": "andamento",
+   "linha_id": 1,
+   "ano_inicio": 2026,
+   "destaque": 0,
+   "ordem": 4
+  },
+  {
+   "id": 5,
+   "slug": "projeto-5",
+   "titulo_pt": "[Projeto 5]",
+   "titulo_en": "[Project 5]",
+   "resumo_pt": "[Resumo do projeto em uma ou duas frases.]",
+   "resumo_en": "[Project summary in one or two sentences.]",
+   "descricao_pt": null,
+   "descricao_en": null,
+   "imagem": null,
+   "status": "andamento",
+   "linha_id": 2,
+   "ano_inicio": 2026,
+   "destaque": 0,
+   "ordem": 5
+  },
+  {
+   "id": 6,
+   "slug": "projeto-6",
+   "titulo_pt": "[Projeto 6]",
+   "titulo_en": "[Project 6]",
+   "resumo_pt": "[Resumo do projeto em uma ou duas frases.]",
+   "resumo_en": "[Project summary in one or two sentences.]",
+   "descricao_pt": null,
+   "descricao_en": null,
+   "imagem": null,
+   "status": "concluido",
+   "linha_id": 3,
+   "ano_inicio": 2022,
+   "destaque": 0,
+   "ordem": 6
+  }
+ ],
+ "projeto_pesquisadores": [
+  {
+   "projeto_id": 1,
+   "pesquisador_id": 1,
+   "papel_pt": "Orientação",
+   "papel_en": "Advisor"
+  },
+  {
+   "projeto_id": 1,
+   "pesquisador_id": 5,
+   "papel_pt": "autor",
+   "papel_en": "author"
+  },
+  {
+   "projeto_id": 1,
+   "pesquisador_id": 6,
+   "papel_pt": "autor",
+   "papel_en": "author"
+  },
+  {
+   "projeto_id": 2,
+   "pesquisador_id": 16,
+   "papel_pt": "Autor",
+   "papel_en": "Author"
+  },
+  {
+   "projeto_id": 2,
+   "pesquisador_id": 17,
+   "papel_pt": "Autora",
+   "papel_en": "Author"
+  },
+  {
+   "projeto_id": 3,
+   "pesquisador_id": 18,
+   "papel_pt": "Autor",
+   "papel_en": "Author"
+  },
+  {
+   "projeto_id": 3,
+   "pesquisador_id": 19,
+   "papel_pt": "Autora",
+   "papel_en": "Author"
+  }
+ ],
+ "repositorios": [
+  {
+   "id": 1,
+   "slug": "coletor-nome",
+   "nome": "[coletor-nome]",
+   "titulo_pt": null,
+   "titulo_en": null,
+   "descricao_pt": "Ferramenta de coleta de dados criada pelo grupo. [O que coleta, de onde e em que formato salva.]",
+   "descricao_en": "Data collection tool built by the group. [What it collects, from where and in which format.]",
+   "url": "https://github.com/[org]/coletor-nome",
+   "docs_url": "https://github.com/[org]/coletor-nome#readme",
+   "tipo": "ferramenta",
+   "linguagem": "Python",
+   "licenca": "MIT",
+   "projeto_id": null,
+   "pesquisador_id": null
+  },
+  {
+   "id": 2,
+   "slug": "coletor-outro",
+   "nome": "[coletor-outro]",
+   "titulo_pt": null,
+   "titulo_en": null,
+   "descricao_pt": "Outra ferramenta de coleta. [Descrição curta, quem mantém e como rodar.]",
+   "descricao_en": "Another collection tool. [Short description, maintainer and how to run it.]",
+   "url": "https://github.com/[org]/coletor-outro",
+   "docs_url": "https://github.com/[org]/coletor-outro#readme",
+   "tipo": "ferramenta",
+   "linguagem": "Python",
+   "licenca": "GPL-3.0",
+   "projeto_id": null,
+   "pesquisador_id": null
+  },
+  {
+   "id": 3,
+   "slug": "uso-do-cimo",
+   "nome": "Uso do CIMO",
+   "titulo_pt": null,
+   "titulo_en": null,
+   "descricao_pt": "Guia e scripts de como o grupo usa o CIMO. [Explicar o que é o CIMO, para que o grupo usa e como começar.]",
+   "descricao_en": "Guide and scripts on how the group uses CIMO. [Explain what CIMO is, what the group uses it for and how to start.]",
+   "url": "https://github.com/[org]/uso-do-cimo",
+   "docs_url": "https://github.com/[org]/uso-do-cimo#readme",
+   "tipo": "guia",
+   "linguagem": "Docs",
+   "licenca": "CC BY 4.0",
+   "projeto_id": null,
+   "pesquisador_id": null
+  },
+  {
+   "id": 4,
+   "slug": "teleop-latencia",
+   "nome": "teleop-latencia",
+   "titulo_pt": "Artigo do Leo",
+   "titulo_en": "Leo's paper",
+   "descricao_pt": "Código e experimentos do artigo do Leo sobre latência variável.",
+   "descricao_en": "Code and experiments from Leo's paper on variable latency.",
+   "url": "https://github.com/[org]/teleop-latencia",
+   "docs_url": null,
+   "tipo": "codigo_artigo",
+   "linguagem": "Python",
+   "licenca": "MIT",
+   "projeto_id": 1,
+   "pesquisador_id": 5
+  },
+  {
+   "id": 5,
+   "slug": "teleop-haptico",
+   "nome": "teleop-haptico",
+   "titulo_pt": "Artigo do Eduardo",
+   "titulo_en": "Eduardo's paper",
+   "descricao_pt": "Controlador compartilhado com retorno háptico, do artigo do Eduardo.",
+   "descricao_en": "Shared controller with haptic feedback, from Eduardo's paper.",
+   "url": "https://github.com/[org]/teleop-haptico",
+   "docs_url": null,
+   "tipo": "codigo_artigo",
+   "linguagem": "C++",
+   "licenca": "BSD-3",
+   "projeto_id": 1,
+   "pesquisador_id": 6
+  },
+  {
+   "id": 6,
+   "slug": "cata-canecas-slam",
+   "nome": "cata-canecas-slam",
+   "titulo_pt": null,
+   "titulo_en": null,
+   "descricao_pt": "Exemplo: mapeamento a laser usado pelo Robô Cata-Canecas.",
+   "descricao_en": "Example: laser mapping used by the Mug-Finder Robot.",
+   "url": "https://github.com/[org]/cata-canecas-slam",
+   "docs_url": null,
+   "tipo": "codigo_artigo",
+   "linguagem": "C++",
+   "licenca": "MIT",
+   "projeto_id": 3,
+   "pesquisador_id": 18
+  }
+ ],
+ "publicacoes": [
+  {
+   "id": 1,
+   "slug": "teleoperacao-latencia-variavel-2026",
+   "titulo": "Teleoperação de braços robóticos sob latência variável",
+   "autores": "Leo Exemplo, Eduardo Exemplo, [Coordenação], Coautor Externo",
+   "veiculo": "Revista Brasileira de Robótica",
+   "ano": 2026,
+   "tipo": "periodico",
+   "resumo_pt": "Quando a rede atrasa, o operador vê o robô no passado e o café vai parar no chão. Este trabalho propõe um controlador que prevê o movimento do braço durante o atraso e reduz pela metade a quantidade de café derramado. [Resumo real da publicação, em português e inglês.]",
+   "resumo_en": "When the network lags, the operator sees the robot in the past and the coffee ends up on the floor. This work proposes a controller that predicts the arm's motion during the delay and halves the amount of spilled coffee. [Real abstract, in Portuguese and English.]",
+   "doi": "10.0000/exemplo.2026",
+   "url_pdf": "https://example.org/exemplo2026.pdf",
+   "url_codigo": "https://github.com/[org]/teleop-latencia",
+   "bibtex": null,
+   "projeto_id": 1
+  },
+  {
+   "id": 2,
+   "slug": "drone-le-lombadas-2026",
+   "titulo": "Um drone que lê lombadas: detecção de livros em estantes",
+   "autores": "Ciclana Exemplo, Fulano Exemplo",
+   "veiculo": "Anais do Congresso de Visão",
+   "ano": 2026,
+   "tipo": "conferencia",
+   "resumo_pt": null,
+   "resumo_en": null,
+   "doi": "10.0000/exemplo.2026b",
+   "url_pdf": null,
+   "url_codigo": null,
+   "bibtex": null,
+   "projeto_id": 2
+  },
+  {
+   "id": 3,
+   "slug": "controle-compartilhado-haptico-2025",
+   "titulo": "Controle compartilhado para teleoperação com retorno háptico",
+   "autores": "Eduardo Exemplo, Leo Exemplo, [Coordenação]",
+   "veiculo": "Workshop de Robótica Aplicada",
+   "ano": 2025,
+   "tipo": "conferencia",
+   "resumo_pt": null,
+   "resumo_en": null,
+   "doi": "10.0000/exemplo.2025",
+   "url_pdf": "https://example.org/exemplo2025.pdf",
+   "url_codigo": "https://github.com/[org]/teleop-haptico",
+   "bibtex": null,
+   "projeto_id": 1
+  },
+  {
+   "id": 4,
+   "slug": "mapeamento-canecas-2025",
+   "titulo": "Mapeamento de canecas em ambientes acadêmicos desorganizados",
+   "autores": "Fulana Exemplo, Beltrano Exemplo",
+   "veiculo": "Revista de Navegação Autônoma",
+   "ano": 2025,
+   "tipo": "periodico",
+   "resumo_pt": null,
+   "resumo_en": null,
+   "doi": "10.0000/exemplo.2025b",
+   "url_pdf": "https://example.org/canecas.pdf",
+   "url_codigo": "https://github.com/[org]/cata-canecas-slam",
+   "bibtex": null,
+   "projeto_id": 3
+  },
+  {
+   "id": 5,
+   "slug": "robos-moveis-laboratorios-2024",
+   "titulo": "Robôs móveis em laboratórios pequenos: um estudo de caso",
+   "autores": "Beltrano Exemplo, [Coordenação]",
+   "veiculo": "Dissertação de Mestrado, [Universidade]",
+   "ano": 2024,
+   "tipo": "dissertacao",
+   "resumo_pt": null,
+   "resumo_en": null,
+   "doi": null,
+   "url_pdf": "https://example.org/dissertacao.pdf",
+   "url_codigo": null,
+   "bibtex": null,
+   "projeto_id": 3
+  },
+  {
+   "id": 6,
+   "slug": "quanto-cafe-robo-2024",
+   "titulo": "Quanto café um robô consegue servir sem derramar?",
+   "autores": "Leo Exemplo, Eduardo Exemplo",
+   "veiculo": "Simpósio de Robótica Doméstica",
+   "ano": 2024,
+   "tipo": "conferencia",
+   "resumo_pt": null,
+   "resumo_en": null,
+   "doi": null,
+   "url_pdf": null,
+   "url_codigo": null,
+   "bibtex": null,
+   "projeto_id": 1
+  },
+  {
+   "id": 7,
+   "slug": "contando-livros-2023",
+   "titulo": "Contando livros em estantes com visão computacional",
+   "autores": "Leo Exemplo, [Coordenação]",
+   "veiculo": "Relatório final de PIBIC, [Universidade]",
+   "ano": 2023,
+   "tipo": "tcc",
+   "resumo_pt": null,
+   "resumo_en": null,
+   "doi": null,
+   "url_pdf": null,
+   "url_codigo": null,
+   "bibtex": null,
+   "projeto_id": null
+  }
+ ],
+ "publicacao_pesquisadores": [
+  {
+   "publicacao_id": 1,
+   "pesquisador_id": 5
+  },
+  {
+   "publicacao_id": 1,
+   "pesquisador_id": 6
+  },
+  {
+   "publicacao_id": 1,
+   "pesquisador_id": 1
+  },
+  {
+   "publicacao_id": 2,
+   "pesquisador_id": 17
+  },
+  {
+   "publicacao_id": 2,
+   "pesquisador_id": 16
+  },
+  {
+   "publicacao_id": 3,
+   "pesquisador_id": 6
+  },
+  {
+   "publicacao_id": 3,
+   "pesquisador_id": 5
+  },
+  {
+   "publicacao_id": 3,
+   "pesquisador_id": 1
+  },
+  {
+   "publicacao_id": 4,
+   "pesquisador_id": 19
+  },
+  {
+   "publicacao_id": 4,
+   "pesquisador_id": 18
+  },
+  {
+   "publicacao_id": 5,
+   "pesquisador_id": 18
+  },
+  {
+   "publicacao_id": 5,
+   "pesquisador_id": 1
+  },
+  {
+   "publicacao_id": 6,
+   "pesquisador_id": 5
+  },
+  {
+   "publicacao_id": 6,
+   "pesquisador_id": 6
+  },
+  {
+   "publicacao_id": 7,
+   "pesquisador_id": 5
+  },
+  {
+   "publicacao_id": 7,
+   "pesquisador_id": 1
+  }
+ ],
+ "datasets": [
+  {
+   "id": 1,
+   "slug": "dataset-edvaldo-luiz",
+   "nome": "[Nome do dataset]",
+   "descricao_pt": "Primeiro dataset do grupo, de Edvaldo e Luiz. [Descrição real: o que contém, como foi coletado e para que serve.]",
+   "descricao_en": "The group's first dataset, by Edvaldo and Luiz. [Real description: contents, how it was collected and what it is for.]",
+   "url_download": "https://example.org/dataset.zip",
+   "url_repo": "https://github.com/[org]/dataset",
+   "licenca": "CC BY 4.0",
+   "formato": "[formato]",
+   "tamanho": "[tamanho]",
+   "ano": 2026,
+   "projeto_id": 1,
+   "exemplo": 0
+  },
+  {
+   "id": 2,
+   "slug": "trajetorias-drone-bibliotecario",
+   "nome": "Trajetórias do Drone Bibliotecário",
+   "descricao_pt": "Mil voos entre estantes, com a posição de cada livro encontrado. Inclui os que o drone derrubou.",
+   "descricao_en": "A thousand flights between shelves, with the position of every book found. Includes the ones the drone knocked over.",
+   "url_download": "https://example.org/drone.zip",
+   "url_repo": "https://github.com/[org]/drone-dataset",
+   "licenca": "CC BY-NC 4.0",
+   "formato": "CSV",
+   "tamanho": "2,3 GB",
+   "ano": 2026,
+   "projeto_id": 2,
+   "exemplo": 1
+  },
+  {
+   "id": 3,
+   "slug": "mapas-cata-canecas",
+   "nome": "Mapas do Robô Cata-Canecas",
+   "descricao_pt": "Nuvens de pontos do laboratório em 40 dias, com a localização de todas as canecas perdidas.",
+   "descricao_en": "Point clouds of the lab over 40 days, with the location of every lost mug.",
+   "url_download": "https://example.org/canecas.zip",
+   "url_repo": "https://github.com/[org]/canecas-dataset",
+   "licenca": "CC BY 4.0",
+   "formato": "PCD",
+   "tamanho": "8,1 GB",
+   "ano": 2025,
+   "projeto_id": 3,
+   "exemplo": 1
+  }
+ ],
+ "dataset_pesquisadores": [
+  {
+   "dataset_id": 1,
+   "pesquisador_id": 7
+  },
+  {
+   "dataset_id": 1,
+   "pesquisador_id": 9
+  },
+  {
+   "dataset_id": 2,
+   "pesquisador_id": 16
+  },
+  {
+   "dataset_id": 2,
+   "pesquisador_id": 17
+  },
+  {
+   "dataset_id": 3,
+   "pesquisador_id": 18
+  },
+  {
+   "dataset_id": 3,
+   "pesquisador_id": 19
+  }
+ ],
+ "noticias": [
+  {
+   "id": 1,
+   "slug": "cata-canecas-47",
+   "data": "2026-12-12",
+   "tag_pt": "Prêmio",
+   "tag_en": "Award",
+   "titulo_pt": "Robô Cata-Canecas encontra 47 canecas em um semestre",
+   "titulo_en": "Mug-Finder Robot finds 47 mugs in one semester",
+   "resumo_pt": "O recorde anterior era 12. A coordenação agradece e pede que ninguém esconda mais canecas no armário.",
+   "resumo_en": "The previous record was 12. The coordinator is grateful and asks that nobody hide more mugs in the cabinet.",
+   "imagem": "img/projetos/robo-cata-canecas.svg",
+   "url": null
+  },
+  {
+   "id": 2,
+   "slug": "artigo-teleoperacao-aceito",
+   "data": "2026-11-28",
+   "tag_pt": "Publicação",
+   "tag_en": "Publication",
+   "titulo_pt": "Artigo sobre teleoperação é aceito em revista",
+   "titulo_en": "Teleoperation paper accepted in a journal",
+   "resumo_pt": "Leo e Eduardo mostram como servir café a distância derramando metade — o que, segundo eles, já é um avanço.",
+   "resumo_en": "Leo and Eduardo show how to serve coffee remotely spilling only half — which, they say, is already progress.",
+   "imagem": "img/projetos/teleoperacao.svg",
+   "url": null
+  },
+  {
+   "id": 3,
+   "slug": "novos-pibic",
+   "data": "2026-11-03",
+   "tag_pt": "Grupo",
+   "tag_en": "Group",
+   "titulo_pt": "Grupo recebe quatro novos alunos de PIBIC",
+   "titulo_en": "Group welcomes four new undergraduate researchers",
+   "resumo_pt": "As boas-vindas incluíram um tour pelo laboratório guiado pelo Drone Bibliotecário.",
+   "resumo_en": "The welcome included a lab tour guided by the Librarian Drone.",
+   "imagem": "img/projetos/drone-bibliotecario.svg",
+   "url": null
+  }
+ ],
+ "parceiros": [
+  {
+   "id": 1,
+   "nome": "[Empresa parceira 1]",
+   "logo": null,
+   "url": null,
+   "ordem": 1
+  },
+  {
+   "id": 2,
+   "nome": "[Empresa parceira 2]",
+   "logo": null,
+   "url": null,
+   "ordem": 2
+  },
+  {
+   "id": 3,
+   "nome": "[Empresa parceira 3]",
+   "logo": null,
+   "url": null,
+   "ordem": 3
+  },
+  {
+   "id": 4,
+   "nome": "[Empresa parceira 4]",
+   "logo": null,
+   "url": null,
+   "ordem": 4
+  },
+  {
+   "id": 5,
+   "nome": "[Empresa parceira 5]",
+   "logo": null,
+   "url": null,
+   "ordem": 5
+  },
+  {
+   "id": 6,
+   "nome": "[Empresa parceira 6]",
+   "logo": null,
+   "url": null,
+   "ordem": 6
+  }
+ ]
+}
