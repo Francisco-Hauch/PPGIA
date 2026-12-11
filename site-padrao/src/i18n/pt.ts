@@ -156,7 +156,10 @@ export const pt = {
   "search.dataset": "dataset",
   "search.datasetsN": "datasets",
   "notfound.titulo": "Página não encontrada",
-  "notfound.texto": "O endereço pode ter mudado ou a página saiu do ar. Tente buscar o que procura.",
+  "notfound.erro": "Erro 404",
+  "notfound.h1": "Esta página se perdeu no laboratório.",
+  "notfound.texto": "O endereço pode ter mudado ou a página ainda não existe. Tente buscar ou volte para o início — o Robô Cata-Canecas já está procurando.",
+  "notfound.ilustracao": "Ilustração: robô perdido procurando a página",
   "notfound.voltar": "Voltar ao início",
   "notfound.verPubs": "Ver publicações",
 } as const;

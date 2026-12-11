@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "npm run data && react-router dev",
-    "build": "npm run data && react-router build",
+    "build": "npm run data && react-router build && tsx scripts/postbuild.ts",
     "preview": "npx --yes serve build/client",
     "test": "vitest run",
     "typecheck": "react-router typegen && tsc --noEmit",

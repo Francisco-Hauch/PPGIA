@@ -158,7 +158,10 @@ export const en: Record<DictKey, string> = {
   "search.dataset": "dataset",
   "search.datasetsN": "datasets",
   "notfound.titulo": "Page not found",
-  "notfound.texto": "The address may have changed or the page was taken down. Try searching for what you need.",
+  "notfound.erro": "Error 404",
+  "notfound.h1": "This page got lost in the lab.",
+  "notfound.texto": "The address may have changed or the page does not exist yet. Try searching or go back home — the Mug-Finder Robot is already looking.",
+  "notfound.ilustracao": "Illustration: a lost robot looking for the page",
   "notfound.voltar": "Back to home",
   "notfound.verPubs": "See publications",
 };

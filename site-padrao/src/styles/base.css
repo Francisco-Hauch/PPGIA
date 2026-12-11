@@ -1,0 +1,60 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: none; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+.mono { font-family: var(--font-mono); }
+.serif { font-family: var(--font-serif); }
+.muted { color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.app > main { flex: 1; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--line); background: rgba(252, 252, 250, 0.85); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 5; }
+.site-header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; min-height: 72px; padding-top: 8px; padding-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+.brand:hover { color: inherit; }
+.brand-mark { width: 36px; height: 36px; border-radius: 6px; background: var(--ink); color: var(--bg); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+.brand-sigla { font-weight: 600; font-size: 15px; }
+.brand-nome { font-size: 12px; color: var(--muted); }
+.main-nav { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; }
+.main-nav .navl { font-size: 15px; padding: 10px 0; }
+.main-nav .navl.icon { display: flex; }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; font-family: var(--font-mono); font-size: 12px; }
+.lang a { border-radius: 999px; padding: 6px 12px; min-height: 32px; display: flex; align-items: center; color: var(--muted); text-decoration: none; }
+.lang a[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.lang a:hover { color: var(--ink); }
+.lang a[aria-current="true"]:hover { color: var(--bg); }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 32px; padding-bottom: 32px; }
+.site-footer .f-left { display: flex; flex-direction: column; gap: 6px; }
+.site-footer .f-title { font-weight: 600; }
+.site-footer .f-sub { color: var(--muted); font-size: 14px; }
+.site-footer .f-right { display: flex; gap: 20px; flex-wrap: wrap; font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+.site-footer .f-right a { color: inherit; }
+
+/* Breadcrumb */
+.crumbs { font-family: var(--font-mono); font-size: 13px; padding-top: 32px; padding-bottom: 24px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); }
+.crumbs .sep { color: var(--faint); }
+.crumbs [aria-current] { color: var(--ink); }
+
+/* Shared bits */
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.eyebrow.acc { color: var(--acc); }
+.lead { margin: 0; font-size: 20px; color: var(--muted); max-width: 760px; }
+.row-gap { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-solid { background: var(--acc); color: #fff; border: 0; border-radius: 6px; padding: 0 20px; min-height: 44px; font: inherit; font-weight: 500; cursor: pointer; }
+
+/* 404 */
+.nf { padding-top: 40px; padding-bottom: 80px; }
+.nf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 80px; align-items: center; min-height: 640px; }
+.nf-text { display: flex; flex-direction: column; gap: 22px; }
+.nf-h1 { margin: 0; font-family: var(--font-serif); font-size: clamp(44px, 6vw, 80px); line-height: 1.02; font-weight: 600; letter-spacing: -0.025em; }
+.nf .sbox { max-width: 760px; }
+.nf-art { display: flex; justify-content: center; }
+.nf-art svg { max-width: 620px; }
