@@ -15,3 +15,6 @@ export const ExternalIcon = ({ size = 16 }: { size?: number }) => (
 export const ImageIcon = ({ size = 28 }: { size?: number }) => (
   <svg {...base} width={size} height={size} strokeWidth={1.5}><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="9" cy="10" r="2" /><path d="M21 17l-5-5-9 8" /></svg>
 );
+export const CodeIcon = ({ size = 20 }: { size?: number }) => (
+  <svg {...base} width={size} height={size}><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" /></svg>
+);

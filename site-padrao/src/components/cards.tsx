@@ -1,10 +1,10 @@
 import { Link } from "react-router";
 import { useLang } from "../i18n";
-import { getLine, projectAuthors } from "../lib/data";
-import { authorsParts, formatDate } from "../lib/format";
+import { datasetAuthors, getLine, projectAuthors } from "../lib/data";
+import { authorsParts, domainPath, formatDate } from "../lib/format";
 import { currentLink } from "../lib/people";
-import type { Noticia, Pessoa, Projeto, Publicacao } from "../lib/types";
-import { ArrowRight } from "./Icons";
+import type { Dataset, Noticia, Pessoa, Projeto, Publicacao, Repo } from "../lib/types";
+import { ArrowRight, CodeIcon } from "./Icons";
 import { Pic, Tag, delay } from "./ui";
 
 export function ProjectCard({ p, i = 0 }: { p: Projeto; i?: number }) {
@@ -96,4 +96,40 @@ export function NewsCard({ n, i = 0 }: { n: Noticia; i?: number }) {
   );
   const cls = `lift news card rv ${delay(i)}`;
   return n.url ? <a href={n.url} className={cls}>{body}</a> : <div className={cls}>{body}</div>;
+}
+
+export function RepoCard({ r }: { r: Repo }) {
+  const { t, pick } = useLang();
+  return (
+    <a className="lift repo" href={r.url} target="_blank" rel="noreferrer">
+      <span className="repo-head">
+        <span className="repo-id">
+          <span className="repo-ic"><CodeIcon /></span>
+          <span className="repo-names">
+            <strong>{pick(r, "titulo") || r.nome}</strong>
+            <span className="repo-url">{domainPath(r.url)}</span>
+          </span>
+        </span>
+        {r.linguagem && <Tag>{r.linguagem}</Tag>}
+      </span>
+      <span className="card-text">{pick(r, "descricao")}</span>
+      <span className="chip-v">{t("project.abrirRepo")} <ArrowRight /></span>
+    </a>
+  );
+}
+
+export function DatasetRow({ d }: { d: Dataset }) {
+  const { href, pick } = useLang();
+  const authors = datasetAuthors(d.id).map((a) => a.nome.split(" ")[0]);
+  const by = authors.length > 1 ? `${authors.slice(0, -1).join(", ")} & ${authors.at(-1)}` : authors[0];
+  return (
+    <Link className="rowl ds-row" to={`${href("/datasets")}#${d.slug}`}>
+      <span className="ds-text">
+        <span className="tt">{d.nome}</span>
+        <span className="card-text">{[by, d.formato, d.tamanho].filter(Boolean).join(" · ") || pick(d, "descricao")}</span>
+      </span>
+      {d.licenca ? <Tag acc>{d.licenca}</Tag> : <span />}
+      <span className="go"><ArrowRight /></span>
+    </Link>
+  );
 }
