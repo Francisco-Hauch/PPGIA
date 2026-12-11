@@ -54,7 +54,7 @@ export function SectionHead({ eyebrow, title, id, to, linkLabel, acc = false }: 
 }
 
 /** Hero for listing pages: blurred photo slot behind breadcrumb, h1, intro and a big counter. */
-export function PageHero({ crumbs, title, intro, count, countLabel, photoLabel }: { crumbs: ReactNode; title: string; intro: string; count?: number; countLabel?: string; photoLabel: string }) {
+export function PageHero({ crumbs, title, intro, count, countLabel, photoLabel, children }: { crumbs: ReactNode; title: string; intro: string; count?: number; countLabel?: string; photoLabel: string; children?: ReactNode }) {
   return (
     <section className="phero">
       <div className="hero-photo" aria-hidden="true">{photoLabel}</div>
@@ -65,6 +65,7 @@ export function PageHero({ crumbs, title, intro, count, countLabel, photoLabel }
             {crumbs}
             <h1 className="rv h1-page">{title}</h1>
             <p className="rv d1 phero-intro">{intro}</p>
+            {children}
           </div>
           {count !== undefined && (
             <div className="phero-count">

@@ -183,3 +183,29 @@
 .fact { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
 .fact dt { color: var(--muted); }
 .fact dd { margin: 0; font-weight: 500; }
+
+/* ---------- Publications ---------- */
+.hero-search { max-width: 960px; margin-top: 8px; }
+.sbox-ic { color: var(--muted); display: flex; }
+.btn-s { background: var(--acc); color: #fff; border: 0; border-radius: 6px; padding: 0 20px; min-height: 44px; font: inherit; font-weight: 500; cursor: pointer; }
+.btn-s:hover { background: var(--acc-deep); }
+.filter-bar .result-count { margin: 0; }
+.year-group { display: grid; grid-template-columns: 160px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid var(--ink); }
+.year-h { margin: 0; font-family: var(--font-mono); font-size: 40px; font-weight: 500; letter-spacing: -0.04em; position: sticky; top: 96px; align-self: start; }
+@media (max-width: 900px) { .year-group { grid-template-columns: 1fr; gap: 8px; } .year-h { position: static; font-size: 28px; } }
+.cite-box { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; max-width: 1100px; }
+.empty-box { padding: 64px; border: 1px dashed var(--acc-line); border-radius: 8px; text-align: center; color: var(--muted); }
+
+/* ---------- Publication ---------- */
+.pub-head { padding-top: 40px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 20px; max-width: none; }
+.pub-head > .tag { align-self: flex-start; }
+.pub-h1 { margin: 0; font-family: var(--font-serif); font-size: clamp(36px, 4.8vw, 72px); line-height: 1.05; font-weight: 600; letter-spacing: -0.025em; max-width: 1400px; }
+.pub-authors { font-size: 19px; }
+.pub-facts { display: flex; flex-wrap: wrap; gap: 32px; padding: 20px 0; margin: 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+.pub-fact { display: flex; flex-direction: column; gap: 4px; padding-right: 32px; border-right: 1px solid var(--line); }
+.pub-fact:last-child { border-right: 0; }
+.pub-fact dt { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.pub-fact dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+.pub-body { background: #fff; border-top: 1px solid var(--line); padding: 72px 0 120px; }
+.pub-aside { gap: 16px; max-width: 520px; position: static; }
+.note-sm { margin: 0; font-size: 13px; color: var(--muted); }

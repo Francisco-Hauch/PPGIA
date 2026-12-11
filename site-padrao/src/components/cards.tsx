@@ -1,9 +1,11 @@
+import { useState } from "react";
 import { Link } from "react-router";
 import { useLang } from "../i18n";
 import { datasetAuthors, getLine, projectAuthors } from "../lib/data";
 import { authorsParts, domainPath, formatDate } from "../lib/format";
 import { currentLink } from "../lib/people";
 import type { Dataset, Noticia, Pessoa, Projeto, Publicacao, Repo } from "../lib/types";
+import { CiteBox } from "./CiteBox";
 import { ArrowRight, CodeIcon } from "./Icons";
 import { Pic, Tag, delay } from "./ui";
 
@@ -32,8 +34,9 @@ export function ProjectCard({ p, i = 0 }: { p: Projeto; i?: number }) {
   );
 }
 
-export function PubRow({ p, i = 0 }: { p: Publicacao; i?: number }) {
+export function PubRow({ p, i = 0, cite = false }: { p: Publicacao; i?: number; cite?: boolean }) {
   const { t, href } = useLang();
+  const [open, setOpen] = useState(false);
   const { lead, member, rest } = authorsParts(p);
   return (
     <article className={`prow rv ${delay(i)}`}>
@@ -49,8 +52,15 @@ export function PubRow({ p, i = 0 }: { p: Publicacao; i?: number }) {
           {p.doi && <a className="mini" href={`https://doi.org/${p.doi}`}>DOI</a>}
           {p.url_pdf && <a className="mini" href={p.url_pdf}>PDF</a>}
           {p.url_codigo && <a className="mini" href={p.url_codigo}>{t("common.codigo")}</a>}
-          <Link className="mini" to={`${href(`/publicacoes/${p.slug}`)}#bibtex`}>{t("common.citar")}</Link>
+          {cite ? (
+            <button type="button" className={`mini${open ? " on" : ""}`} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+              {t("pubs.citarBib")}
+            </button>
+          ) : (
+            <Link className="mini" to={`${href(`/publicacoes/${p.slug}`)}#bibtex`}>{t("common.citar")}</Link>
+          )}
         </span>
+        {cite && open && <CiteBox p={p} />}
       </div>
       <span className="tag prow-tag">{t(`tipo.${p.tipo}`)}</span>
     </article>
