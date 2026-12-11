@@ -3,12 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "react-router dev",
-    "build": "react-router build",
+    "dev": "npm run data && react-router dev",
+    "build": "npm run data && react-router build",
     "preview": "npx --yes serve build/client",
     "test": "vitest run",
     "typecheck": "react-router typegen && tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "data": "tsx scripts/build-data.ts"
   },
   "dependencies": {
     "@react-router/node": "^8.5.4",
