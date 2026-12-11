@@ -1,0 +1,314 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Busca.dc.html": {
+      "expand": "fill",
+      "h": 2250,
+      "is_interactive": true,
+      "title": "Resultados da busca",
+      "w": 2925,
+      "x": 13059,
+      "y": 4203
+    },
+    "BuscaLSC.dc.html": {
+      "expand": "fill",
+      "h": 2150,
+      "is_interactive": true,
+      "title": "Busca · LSC",
+      "w": 2925,
+      "x": 13059,
+      "y": 10863
+    },
+    "Datasets.dc.html": {
+      "expand": "fill",
+      "h": 2150,
+      "is_interactive": true,
+      "title": "Datasets",
+      "w": 2925,
+      "x": 16064,
+      "y": 281
+    },
+    "DatasetsLSC.dc.html": {
+      "expand": "fill",
+      "h": 2400,
+      "is_interactive": true,
+      "title": "Datasets · LSC",
+      "w": 2925,
+      "x": 16064,
+      "y": 6983
+    },
+    "Erro404.dc.html": {
+      "expand": "fill",
+      "h": 1200,
+      "is_interactive": true,
+      "title": "Página não encontrada (404)",
+      "w": 2925,
+      "x": 16064,
+      "y": 4203
+    },
+    "Erro404LSC.dc.html": {
+      "expand": "fill",
+      "h": 1200,
+      "is_interactive": true,
+      "title": "404 · LSC",
+      "w": 2925,
+      "x": 16064,
+      "y": 10863
+    },
+    "Home05Carrossel.dc.html": {
+      "expand": "fill",
+      "h": 2800,
+      "is_interactive": true,
+      "title": "Home 05 · Paper (carrossel de projetos)",
+      "w": 2925,
+      "x": 4044,
+      "y": 281
+    },
+    "Inicio.dc.html": {
+      "expand": "fill",
+      "h": 4200,
+      "is_interactive": true,
+      "title": "Início · nova Home",
+      "w": 2925,
+      "x": 1039,
+      "y": 281
+    },
+    "InicioLSC.dc.html": {
+      "expand": "fill",
+      "h": 3800,
+      "is_interactive": true,
+      "title": "Início · design system do site LSC",
+      "w": 2925,
+      "x": 3594,
+      "y": 6833
+    },
+    "Perfil.dc.html": {
+      "expand": "fill",
+      "h": 2300,
+      "is_interactive": true,
+      "title": "Perfil (pesquisador)",
+      "w": 2925,
+      "x": 4044,
+      "y": 4203
+    },
+    "PerfilLSC.dc.html": {
+      "expand": "fill",
+      "h": 2400,
+      "is_interactive": true,
+      "title": "Perfil · LSC",
+      "w": 2925,
+      "x": 4044,
+      "y": 10863
+    },
+    "Pesquisadores.dc.html": {
+      "expand": "fill",
+      "h": 3500,
+      "is_interactive": true,
+      "title": "Pesquisadores",
+      "w": 2925,
+      "x": 7049,
+      "y": 281
+    },
+    "PesquisadoresLSC.dc.html": {
+      "expand": "fill",
+      "h": 3500,
+      "is_interactive": true,
+      "title": "Pesquisadores · LSC",
+      "w": 2925,
+      "x": 7049,
+      "y": 6983
+    },
+    "Projeto.dc.html": {
+      "expand": "fill",
+      "h": 2400,
+      "is_interactive": true,
+      "title": "Projeto (Teleoperação)",
+      "w": 2925,
+      "x": 7049,
+      "y": 4203
+    },
+    "ProjetoLSC.dc.html": {
+      "expand": "fill",
+      "h": 2550,
+      "is_interactive": true,
+      "title": "Projeto · LSC",
+      "w": 2925,
+      "x": 7049,
+      "y": 10863
+    },
+    "Projetos.dc.html": {
+      "expand": "fill",
+      "h": 2300,
+      "is_interactive": true,
+      "title": "Projetos",
+      "w": 2925,
+      "x": 10054,
+      "y": 281
+    },
+    "ProjetosLSC.dc.html": {
+      "expand": "fill",
+      "h": 2300,
+      "is_interactive": true,
+      "title": "Projetos · LSC",
+      "w": 2925,
+      "x": 10054,
+      "y": 6983
+    },
+    "Publicacao.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "title": "Publicação (detalhe)",
+      "w": 2925,
+      "x": 10054,
+      "y": 4203
+    },
+    "PublicacaoLSC.dc.html": {
+      "expand": "fill",
+      "h": 1850,
+      "is_interactive": true,
+      "title": "Publicação · LSC",
+      "w": 2925,
+      "x": 10054,
+      "y": 10863
+    },
+    "Publicacoes.dc.html": {
+      "expand": "fill",
+      "h": 2500,
+      "is_interactive": true,
+      "title": "Publicações",
+      "w": 2925,
+      "x": 13059,
+      "y": 281
+    },
+    "PublicacoesLSC.dc.html": {
+      "expand": "fill",
+      "h": 2700,
+      "is_interactive": true,
+      "title": "Publicações · LSC",
+      "w": 2925,
+      "x": 13059,
+      "y": 6983
+    },
+    "Software.dc.html": {
+      "expand": "fill",
+      "h": 2000,
+      "is_interactive": true,
+      "title": "Software livre",
+      "w": 2925,
+      "x": 19118,
+      "y": 281
+    },
+    "SoftwareLSC.dc.html": {
+      "expand": "fill",
+      "h": 1900,
+      "is_interactive": true,
+      "title": "Software livre · LSC",
+      "w": 2925,
+      "x": 19118,
+      "y": 6983
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-10T00:50:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "intro",
+    "t0",
+    "t0b",
+    "t3",
+    "t4",
+    "t1",
+    "t2"
+  ],
+  "notes": {
+    "intro": {
+      "fill": "blue",
+      "text": "20 direções de Home para o site do grupo.\n\nBase comum (do PDF): fundo claro slate, um destaque só para ações e números, sans + mono, cantos 6–8px, pílulas nos filtros, conteúdo até 1200px, seletor PT/EN, animações curtas (entrada com leve subida, cards que sobem no hover).\n\nTextos entre [colchetes] são pendências do comitê.\n\nEscolha 2–3 favoritas para virar o design system.",
+      "w": 440,
+      "x": -2526,
+      "y": 20
+    },
+    "t0": {
+      "kind": "title1",
+      "maxW": 2925,
+      "text": "Nova Home · nosso padrão",
+      "w": 240,
+      "x": 1039,
+      "y": 20
+    },
+    "t0b": {
+      "kind": "title1",
+      "maxW": 2925,
+      "text": "Nova Home · padrão do site LSC",
+      "w": 240,
+      "x": -1966,
+      "y": 20
+    },
+    "t1": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "Páginas do menu",
+      "w": 240,
+      "x": 7049,
+      "y": 20
+    },
+    "t2": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "Detalhe, busca e erro",
+      "w": 240,
+      "x": 4044,
+      "y": 3963
+    },
+    "t3": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "Padrão LSC · páginas do menu",
+      "w": 240,
+      "x": 7049,
+      "y": 6743
+    },
+    "t4": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "Padrão LSC · detalhe, busca e erro",
+      "w": 240,
+      "x": 4044,
+      "y": 10623
+    }
+  },
+  "order": [
+    "InicioLSC.dc.html",
+    "Inicio.dc.html",
+    "Home05Carrossel.dc.html",
+    "Pesquisadores.dc.html",
+    "Projetos.dc.html",
+    "Publicacoes.dc.html",
+    "Datasets.dc.html",
+    "Perfil.dc.html",
+    "Projeto.dc.html",
+    "Publicacao.dc.html",
+    "Busca.dc.html",
+    "Erro404.dc.html",
+    "Software.dc.html",
+    "PesquisadoresLSC.dc.html",
+    "ProjetosLSC.dc.html",
+    "PublicacoesLSC.dc.html",
+    "DatasetsLSC.dc.html",
+    "SoftwareLSC.dc.html",
+    "PerfilLSC.dc.html",
+    "ProjetoLSC.dc.html",
+    "PublicacaoLSC.dc.html",
+    "BuscaLSC.dc.html",
+    "Erro404LSC.dc.html"
+  ],
+  "pages": [],
+  "title": "Site do Grupo de Pesquisa — Home"
+}
