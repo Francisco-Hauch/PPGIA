@@ -1,32 +1,19 @@
-# Site do grupo de pesquisa
+# Laboratório de Sistemas Ciberfísicos (LSC) · PPGIa / PUCPR
 
-Site estático e bilíngue (PT/EN) do grupo: pesquisadores, projetos, publicações, datasets e software.
+Site estático e bilíngue (PT/EN) do laboratório: pesquisadores, projetos, publicações, datasets e software.
 Os dados ficam em arquivos SQL versionados neste repositório. O build transforma esses arquivos em JSON e gera um HTML por página,
 e o resultado é publicado no GitHub Pages. O site não tem servidor, banco online nem login.
 
-## Duas versões para o coordenador escolher
+![Home do site](docs/img/home-lsc.jpg)
 
-| Pasta | Visual | Home |
-|---|---|---|
-| [`site-padrao/`](site-padrao) | Claro, tipografia serifada, cartões arredondados, vinho como destaque | ![Home Padrão](docs/img/home-padrao.jpg) |
-| [`site-lsc/`](site-lsc) | Fundo quadriculado, caixas com borda e barra escura, tipografia mono em caixa alta | ![Home LSC](docs/img/home-lsc.jpg) |
-
-As duas versões têm as mesmas 11 páginas e o mesmo conteúdo, e compartilham dados, lógica e testes.
-As pastas `data/`, `scripts/`, `src/lib/`, `src/i18n/` e `src/hooks/` são idênticas.
-O que muda é a camada visual: `src/components/`, `src/routes/` (marcação) e `src/styles/`.
-
-**Depois da escolha:**
-
-1. Apague a pasta da versão que não foi escolhida.
-2. Em `.github/workflows/deploy.yml`, deixe só a pasta escolhida em `options`, `default` e no fallback de `SITE`.
-3. Em `.github/workflows/ci.yml`, deixe só ela na `matrix.site`.
+O código está em [`site-lsc/`](site-lsc). A pasta `design/` guarda os modelos do Claude Design que serviram de referência.
 
 ## Rodar localmente
 
 Requer Node 24 ou mais novo, que já traz o `node:sqlite`.
 
 ```bash
-cd site-padrao        # ou site-lsc
+cd site-lsc
 npm ci
 npm run dev           # http://localhost:5173/pt
 ```
@@ -34,10 +21,12 @@ npm run dev           # http://localhost:5173/pt
 | Comando | O que faz |
 |---|---|
 | `npm run dev` | Gera os dados e sobe o servidor de desenvolvimento |
-| `npm test` | Roda os testes, incluindo um build completo com o base path do GitHub Pages |
+| `npm test` | Roda os testes, incluindo um build completo com base path |
 | `npm run lint` / `npm run typecheck` | ESLint / TypeScript |
 | `npm run build` | Gera `build/client/`, o site estático pronto para publicar |
 | `npm run preview` | Serve o `build/client/` localmente |
+
+Depois de editar um arquivo em `data/seed/`, reinicie o `npm run dev`: os dados são gerados quando o servidor sobe.
 
 ## Como funciona
 
@@ -45,26 +34,34 @@ npm run dev           # http://localhost:5173/pt
 data/schema.sql + data/seed/*.sql  →  scripts/build-data.ts  →  src/generated/data.json  →  React Router (prerender)  →  build/client/*.html
 ```
 
-- **Dados:** `data/seed/*.sql` são executados em ordem num SQLite em memória. O build falha nestes casos:
-  - chave estrangeira inválida;
-  - imagem referenciada que não existe em `public/`;
-  - campo obrigatório vazio.
-
-  Ele também avisa quando um campo `_en` está vazio. Nesse caso, a página em inglês mostra o texto em português.
-- **Histórico:** ninguém é apagado. Cada mudança de nível (PIBIC → Mestrado → …) é um novo registro em `vinculos`. Quem não tem vínculo aberto aparece em *Egressos*.
+- **Dados:** `data/seed/*.sql` são executados em ordem num SQLite em memória. O build falha com chave estrangeira inválida,
+  imagem referenciada que não existe em `public/` ou campo obrigatório vazio. Campo `_en` vazio só gera aviso:
+  a página em inglês mostra o texto em português.
+- **Testes:** usam um seed de exemplo fixo (`tests/fixtures/site/`), para que os dados reais possam mudar à vontade.
+  O teste `tests/real-data.test.ts` garante que o seed real sempre gera o site.
+- **Histórico:** ninguém é apagado. Cada mudança de nível (PIBIC → Mestrado → …) é um novo registro em `vinculos`.
+  Quem não tem vínculo aberto aparece em *Egressos*.
 - **Rotas:** `/pt/...` e `/en/...`. A raiz redireciona para `/pt`, e endereços desconhecidos mostram a página 404.
-- **Busca e filtros:** acontecem no navegador e ignoram acentos. O estado fica na URL (`?q=`, `?tipo=`, `?linha=`, `?status=`), então um link filtrado pode ser compartilhado.
-- **Publicações:** cada uma tem página própria com BibTeX (copiar ou baixar) e as meta tags `citation_*` lidas pelo Google Scholar.
+- **Busca e filtros:** acontecem no navegador e ignoram acentos. O estado fica na URL (`?q=`, `?tipo=`, `?linha=`, `?status=`).
+- **Publicações:** cada uma tem página própria com BibTeX (copiar ou baixar) e as meta tags `citation_*` do Google Scholar.
 
-## Deploy
+## Deploy no GitHub Pages
 
-- **Automático:** todo push na `main` publica a versão padrão (`site-padrao`).
-- **Manual:** em *Actions → Deploy no GitHub Pages → Run workflow*, escolha a pasta.
-- **Base path:** é o nome do repositório (`/<repo>/`) e é definido no workflow.
-- **Primeira vez:** em *Settings → Pages*, selecione **GitHub Actions** como fonte.
+1. Crie um repositório no GitHub e envie este projeto para a branch `main`:
+   ```bash
+   git remote add origin https://github.com/<usuario-ou-organizacao>/<repositorio>.git
+   git push -u origin main
+   ```
+2. No repositório, vá em **Settings → Pages** e, em *Build and deployment → Source*, escolha **GitHub Actions**.
+3. Em **Actions → Deploy no GitHub Pages → Run workflow** (ou com um novo push na `main`), o site é testado, gerado e publicado.
+   O endereço aparece no resumo do job `deploy`: `https://<usuario>.github.io/<repositorio>/`.
 
-O CI roda `npm ci`, lint, typecheck, testes e build nas duas pastas a cada pull request.
+O endereço base vem do nome do repositório, então nada precisa ser configurado à mão.
+Num repositório chamado `<usuario>.github.io`, o site é servido na raiz. Para um domínio próprio, configure-o em *Settings → Pages*
+e troque o `BASE_PATH` dos workflows por `/`.
+
+O workflow `CI` roda lint, typecheck, testes e build em todo pull request.
 
 ## Atualização semestral
 
-Veja o `CONTRIBUTING.md` da pasta escolhida.
+Veja [`site-lsc/CONTRIBUTING.md`](site-lsc/CONTRIBUTING.md).

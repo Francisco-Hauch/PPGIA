@@ -1,3 +1,0 @@
--- (id, slug, nome, descricao_pt, descricao_en, url_download, url_repo, licenca, formato, tamanho, ano, projeto_id, exemplo)
--- (dataset_id, pesquisador_id) em dataset_pesquisadores.
--- Ainda não há datasets publicados (o de Edvaldo e Luiz está em preparação).

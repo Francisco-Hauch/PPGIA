@@ -1,6 +1,0 @@
-INSERT INTO grupo (id, sigla, nome_pt, nome_en, universidade, departamento, programa, email, sala, ano_fundacao, github_url, atualizado_pt, atualizado_en, tagline_pt, tagline_en, sobre_pt, sobre_en, missao_pt, missao_en, palavras_chave_pt, palavras_chave_en, foto_hero, foto_equipe)
-VALUES (1, 'GP', 'Grupo', 'Group', 'Univ', 'Depto', 'Prog', 'a@b.br', 'Sala 1', 2020, 'https://github.com/x', '2026.2', '2026.2', 'Frase', 'Phrase', 'Sobre', 'About', 'Missão', 'Mission', 'a, b', 'a, b', NULL, NULL);
-INSERT INTO linhas_pesquisa (id, slug, titulo_pt, titulo_en, descricao_pt, descricao_en, ordem) VALUES (1, 'robotica', 'Robótica', 'Robotics', 'd', 'd', 1);
-INSERT INTO pesquisadores (id, slug, nome, foto, email, lattes, orcid, github, scholar, bio_pt, bio_en, linha_id, destino_pt, destino_en) VALUES (1, 'leo', 'Leo', NULL, NULL, NULL, NULL, NULL, NULL, 'Bio', 'Bio', 1, NULL, NULL);
-INSERT INTO projetos (id, slug, titulo_pt, titulo_en, resumo_pt, resumo_en, descricao_pt, descricao_en, imagem, status, linha_id, ano_inicio, destaque, ordem) VALUES (1, 'teleop', 'Teleoperação', 'Teleoperation', 'r', 'r', 'd', 'd', NULL, 'andamento', 1, 2024, 1, 1);
-INSERT INTO projeto_pesquisadores (projeto_id, pesquisador_id, papel_pt, papel_en) VALUES (1, 1, 'autor', 'author');

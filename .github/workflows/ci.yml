@@ -2,34 +2,28 @@ name: CI
 
 on:
   pull_request:
-  push:
-    branches-ignore: [main]
 
 permissions:
   contents: read
 
 jobs:
   check:
-    name: ${{ matrix.site }}
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        site: [site-padrao, site-lsc]
     defaults:
       run:
-        working-directory: ${{ matrix.site }}
+        working-directory: site-lsc
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: ${{ matrix.site }}/package-lock.json
+          cache-dependency-path: site-lsc/package-lock.json
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+          # Repositório <usuario>.github.io é servido na raiz; os demais em /<repositorio>/.
+          BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}

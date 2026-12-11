@@ -1,17 +1,11 @@
 name: Deploy no GitHub Pages
 
-# Publica UMA das duas versões. Depois que o coordenador escolher, apague a outra pasta
-# e troque o padrão abaixo (default/fallback) pelo nome da pasta que ficou.
+# Todo push na main testa, gera e publica o site (pasta site-lsc).
+# Também pode ser disparado à mão em Actions → "Deploy no GitHub Pages" → Run workflow.
 on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      site:
-        description: Pasta do site a publicar
-        type: choice
-        options: [site-padrao, site-lsc]
-        default: site-padrao
 
 permissions:
   contents: read
@@ -22,31 +16,32 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
-env:
-  SITE: ${{ inputs.site || 'site-padrao' }}
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site-lsc
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: ${{ env.SITE }}/package-lock.json
-      - name: Instalar, testar e gerar o site
-        working-directory: ${{ env.SITE }}
+          cache-dependency-path: site-lsc/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - name: Gerar o site
+        run: npm run build
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
-        run: |
-          npm ci
-          npm test
-          npm run build
+          # Repositório <usuario>.github.io é servido na raiz; os demais em /<repositorio>/.
+          BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ env.SITE }}/build/client
+          path: site-lsc/build/client
 
   deploy:
     needs: build
