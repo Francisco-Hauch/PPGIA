@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { NewsCard } from "../components/cards";
 import { Box, Pic } from "../components/ui";
 import { useCountUp } from "../hooks/useCountUp";
-import { isLang, translate, useLang, type DictKey } from "../i18n";
+import { isLang, pick, translate, useLang, type DictKey } from "../i18n";
 import { getGroup, getLines, getNews, getPartners, getStats } from "../lib/data";
 import { pad2 } from "../lib/format";
 import type { Route } from "./+types/home";
@@ -11,7 +11,8 @@ export const meta = ({ params }: Route.MetaArgs) => {
   // "/404" also matches /:lang + index; keep the 404 title there.
   if (!isLang(params.lang)) return [{ title: translate("pt", "notfound.titulo") }];
   const g = getGroup();
-  return [{ title: `${g.sigla} · ${params.lang === "en" ? g.nome_en ?? g.nome_pt : g.nome_pt}` }, { name: "description", content: params.lang === "en" ? g.tagline_en ?? "" : g.tagline_pt ?? "" }];
+  const lang = isLang(params.lang) ? params.lang : "pt";
+  return [{ title: `${g.sigla} · ${pick(g, "nome", lang)}` }, { name: "description", content: pick(g, "tagline", lang) }];
 };
 
 function Stat({ value, label }: { value: number; label: string }) {

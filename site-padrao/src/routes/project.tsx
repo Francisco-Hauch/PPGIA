@@ -4,17 +4,18 @@ import { ArrowRight } from "../components/Icons";
 import { NotFoundContent } from "../components/NotFoundContent";
 import { DatasetRow, PubRow, RepoCard } from "../components/cards";
 import { Pic, SectionHead } from "../components/ui";
-import { useLang } from "../i18n";
+import { isLang, pick, useLang } from "../i18n";
 import { getLine, getProject, projectDatasets, projectPubs, projectRepos, projectTeam } from "../lib/data";
 import { pad2 } from "../lib/format";
+import { markdown } from "../lib/markdown";
 import { currentLink, lastLink } from "../lib/people";
 import type { Route } from "./+types/project";
 
 export const meta = ({ params }: Route.MetaArgs) => {
   const p = getProject(params.slug);
   if (!p) return [{ title: "404" }];
-  const en = params.lang === "en";
-  return [{ title: en ? p.titulo_en ?? p.titulo_pt : p.titulo_pt }, { name: "description", content: en ? p.resumo_en ?? p.resumo_pt : p.resumo_pt }];
+  const lang = isLang(params.lang) ? params.lang : "pt";
+  return [{ title: pick(p, "titulo", lang) }, { name: "description", content: pick(p, "resumo", lang) }];
 };
 
 export default function Project() {
@@ -59,7 +60,7 @@ export default function Project() {
             {pick(p, "descricao") && (
               <section aria-labelledby="pj-desc">
                 <SectionHead eyebrow={t("project.sobre")} title={t("project.descricao")} id="pj-desc" />
-                <p className="prose">{pick(p, "descricao")}</p>
+                <div className="prose md" dangerouslySetInnerHTML={{ __html: markdown(pick(p, "descricao")) }} />
               </section>
             )}
             {repos.length > 0 && (

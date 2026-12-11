@@ -232,3 +232,10 @@ mark { background: var(--blush); color: var(--wine); padding: 0 3px; }
   .b1, .b2, .b1::before, .b2::before, .cell, .cell .ar, .img > div, .logo, .mb, .mb::before, .row, .row .ar, .pov, .pl { transition: none; }
   .cell:hover .ar, .cell:hover .img > div, .row:hover .ar { transform: none; }
 }
+
+/* Markdown in long descriptions */
+.md > :first-child { margin-top: 0; }
+.md > :last-child { margin-bottom: 0; }
+.md p, .md ul, .md ol { margin: 0 0 0.9em; }
+.md ul, .md ol { padding-left: 1.3em; }
+.md a { color: var(--wine); }

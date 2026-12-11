@@ -5,7 +5,7 @@ import { CiteButtons } from "../components/CiteBox";
 import { NotFoundContent } from "../components/NotFoundContent";
 import { ProjectCard } from "../components/cards";
 import { Box, Tag } from "../components/ui";
-import { useLang } from "../i18n";
+import { isLang, pick, useLang } from "../i18n";
 import { toBibtex } from "../lib/bibtex";
 import { getProjectById, getPublication, pubMembers } from "../lib/data";
 import type { Publicacao } from "../lib/types";
@@ -31,7 +31,7 @@ function scholarMeta(p: Publicacao) {
 export const meta = ({ params }: Route.MetaArgs) => {
   const p = getPublication(params.slug);
   if (!p) return [{ title: "404" }];
-  const resumo = params.lang === "en" ? p.resumo_en ?? p.resumo_pt : p.resumo_pt;
+  const resumo = pick(p, "resumo", isLang(params.lang) ? params.lang : "pt");
   return [{ title: p.titulo }, ...(resumo ? [{ name: "description", content: resumo }] : []), ...scholarMeta(p)];
 };
 

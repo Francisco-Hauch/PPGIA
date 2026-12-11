@@ -1,5 +1,5 @@
 node_modules/
-build/
+/site-*/build/
 *.db
 **/src/generated/
 .react-router/
