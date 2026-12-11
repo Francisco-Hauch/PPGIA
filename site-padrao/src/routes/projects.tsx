@@ -1,7 +1,7 @@
-import { useSearchParams } from "react-router";
 import { Breadcrumb } from "../components/Breadcrumb";
 import { ProjectCard } from "../components/cards";
 import { PageHero } from "../components/ui";
+import { useUrlParams } from "../hooks/useUrlParams";
 import { translate, useLang } from "../i18n";
 import { getLines, getProjects } from "../lib/data";
 import { pad2 } from "../lib/format";
@@ -14,20 +14,14 @@ const STATUSES: Status[] = ["andamento", "concluido"];
 
 export default function Projects() {
   const { t, pick } = useLang();
-  const [params, setParams] = useSearchParams();
+  const { get, set } = useUrlParams();
   const lines = getLines();
-  const linha = params.get("linha") ?? "";
-  const status = params.get("status") ?? "";
+  const linha = get("linha");
+  const status = get("status");
   const lineId = lines.find((l) => l.slug === linha)?.id;
   const all = getProjects();
   const shown = all.filter((p) => (!linha || p.linha_id === lineId) && (!status || p.status === status));
 
-  const set = (key: "linha" | "status", value: string) => {
-    const next = new URLSearchParams(params);
-    if (value) next.set(key, value);
-    else next.delete(key);
-    setParams(next, { replace: true, preventScrollReset: true });
-  };
   const pill = (key: "linha" | "status", value: string, label: string, current: string) => (
     <button key={value || "all"} type="button" className={`pill${current === value ? " on" : ""}`} aria-pressed={current === value} onClick={() => set(key, value)}>
       {label}

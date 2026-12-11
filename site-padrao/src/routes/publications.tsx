@@ -1,9 +1,9 @@
-import { type FormEvent, useState } from "react";
-import { useSearchParams } from "react-router";
+import type { FormEvent } from "react";
 import { Breadcrumb } from "../components/Breadcrumb";
 import { SearchIcon } from "../components/Icons";
 import { PubRow } from "../components/cards";
 import { PageHero } from "../components/ui";
+import { useUrlParams } from "../hooks/useUrlParams";
 import { translate, useLang, type DictKey } from "../i18n";
 import { getPublications } from "../lib/data";
 import { pad2 } from "../lib/format";
@@ -26,10 +26,9 @@ const matches = (p: Publicacao, q: string) => !q || normalize([p.titulo, p.autor
 
 export default function Publications() {
   const { t } = useLang();
-  const [params, setParams] = useSearchParams();
-  const q = params.get("q") ?? "";
-  const tipo = params.get("tipo") ?? "";
-  const [draft, setDraft] = useState(q);
+  const { get, set: update } = useUrlParams();
+  const q = get("q");
+  const tipo = get("tipo");
   const all = getPublications();
   const nq = normalize(q.trim());
   const byText = all.filter((p) => matches(p, nq));
@@ -40,15 +39,9 @@ export default function Publications() {
   );
   const years = [...new Set(shown.map((p) => p.ano))].sort((a, b) => b - a);
 
-  const update = (key: "q" | "tipo", value: string) => {
-    const next = new URLSearchParams(params);
-    if (value) next.set(key, value);
-    else next.delete(key);
-    setParams(next, { replace: true, preventScrollReset: true });
-  };
-  const submit = (e: FormEvent) => {
+  const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    update("q", draft.trim());
+    update("q", String(new FormData(e.currentTarget).get("q") ?? "").trim());
   };
 
   return (
@@ -61,10 +54,10 @@ export default function Publications() {
         countLabel={t("stats.publicacoes")}
         photoLabel={t("home.fotoLab")}
       >
-        <form className="sbox hero-search" role="search" onSubmit={submit}>
+        <form key={q} className="sbox hero-search" role="search" onSubmit={submit}>
           <span className="sbox-ic"><SearchIcon /></span>
           <label htmlFor="qpub" className="sr-only">{t("pubs.buscar")}</label>
-          <input id="qpub" className="inp" type="search" value={draft} placeholder={t("pubs.placeholder")} onChange={(e) => setDraft(e.target.value)} />
+          <input id="qpub" className="inp" type="search" name="q" defaultValue={q} placeholder={t("pubs.placeholder")} />
           <button type="submit" className="btn-s">{t("nav.buscar")}</button>
         </form>
       </PageHero>

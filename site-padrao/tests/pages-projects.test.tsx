@@ -40,3 +40,14 @@ describe("Projeto", () => {
     expect(await screen.findByText("Esta página se perdeu no laboratório.")).toBeInTheDocument();
   });
 });
+
+describe("prerender/hydration", () => {
+  it("server markup ignores the query string so hydration matches the static HTML", async () => {
+    const { renderToString } = await import("react-dom/server");
+    const { createRoutesStub } = await import("react-router");
+    const Projects = (await import("../src/routes/projects")).default;
+    const Stub = createRoutesStub([{ path: "/:lang/projetos", Component: Projects }]);
+    const html = renderToString(<Stub initialEntries={["/pt/projetos?status=concluido"]} />);
+    expect(html).toContain("06<!-- --> <!-- -->projetos");
+  });
+});
