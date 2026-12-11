@@ -23,7 +23,7 @@ export function Header() {
     <header className="site-header">
       <div className="wrap">
         <Link to={href("/")} className="brand">
-          <span className="brand-mark" aria-hidden="true">{g.sigla.replace(/[[\]]/g, "").slice(0, 3)}</span>
+          {g.logo ? <img className="brand-logo" src={`${import.meta.env.BASE_URL}${g.logo}`} alt="" /> : <span className="brand-mark" aria-hidden="true">{g.sigla.replace(/[[\]]/g, "").slice(0, 3)}</span>}
           <span className="brand-text">
             <span className="brand-nome">{pick(g, "nome")}</span>
             <span className="brand-sub">{[g.programa, g.universidade].filter(Boolean).join(" / ")} · {g.sigla}</span>

@@ -12,7 +12,8 @@ CREATE TABLE grupo (
   sobre_pt TEXT, sobre_en TEXT,
   missao_pt TEXT, missao_en TEXT,
   palavras_chave_pt TEXT, palavras_chave_en TEXT,
-  foto_hero TEXT, foto_equipe TEXT
+  foto_hero TEXT, foto_equipe TEXT,
+  logo TEXT
 );
 
 CREATE TABLE linhas_pesquisa (
@@ -36,8 +37,8 @@ CREATE TABLE pesquisadores (
 CREATE TABLE vinculos (
   id INTEGER PRIMARY KEY,
   pesquisador_id INTEGER NOT NULL REFERENCES pesquisadores(id),
-  nivel TEXT NOT NULL CHECK (nivel IN ('coordenacao','pos_doc','doutorado','mestrado','pibic','colaborador')),
-  ano_entrada INTEGER NOT NULL,
+  nivel TEXT NOT NULL CHECK (nivel IN ('coordenacao','pos_doc','doutorado','mestrado','pibic','colaborador','estudante')),
+  ano_entrada INTEGER, -- opcional: o CNPq muitas vezes só informa a saída
   ano_saida INTEGER,
   descricao_pt TEXT, descricao_en TEXT
 );

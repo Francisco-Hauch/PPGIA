@@ -87,14 +87,15 @@ export default function Home() {
         </Box>
       </div>
 
+      {getNews().length > 0 && (
       <div className="wrap mt56">
         <Box title={t("home.noticias")} label={t("home.noticias")} className="rv">
           <div className="cells news-cells">
             {getNews().slice(0, 3).map((n, i) => <NewsCard key={n.id} n={n} i={i} />)}
           </div>
-          <div className="box-note">// {t("home.noticiasExemplo")}</div>
         </Box>
       </div>
+      )}
 
       <div className="wrap mt56">
         <Box title={t("home.parceirosTitulo")} label={t("home.parceiros")} side={<span className="k light">{t("home.parceirosNota")}</span>} className="rv">

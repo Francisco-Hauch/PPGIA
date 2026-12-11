@@ -4,7 +4,7 @@ import { Breadcrumb } from "../components/Breadcrumb";
 import { PersonCard } from "../components/cards";
 import { Box, PageHero, Pic } from "../components/ui";
 import { translate, useLang } from "../i18n";
-import { getAlumni, groupByLevel, NIVEIS, trajectory } from "../lib/people";
+import { getAlumni, groupByLevel, NIVEIS, periodo, trajectory } from "../lib/people";
 import { pad2 } from "../lib/format";
 import type { Nivel } from "../lib/types";
 import type { Route } from "./+types/people";
@@ -19,7 +19,7 @@ export default function People() {
   const [filter, setFilter] = useState<Nivel | "all">("all");
   const alumni = getAlumni();
   const pathOf = (id: number) =>
-    trajectory(id).map((v) => `${t(`nivel.${v.nivel}`)} ${v.ano_entrada}–${v.ano_saida ?? t("common.atual")}`).join(" → ");
+    trajectory(id).map((v) => `${t(`nivel.${v.nivel}`)} ${periodo(v, t)}`).join(" → ");
 
   return (
     <>

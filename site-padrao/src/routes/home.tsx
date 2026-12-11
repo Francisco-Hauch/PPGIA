@@ -86,15 +86,16 @@ export default function Home() {
         </div>
       </section>
 
+      {getNews().length > 0 && (
       <section className="band" aria-label={t("home.noticias")}>
         <div className="wrap">
           <SectionHead eyebrow={t("home.noticias")} title={t("home.noticiasTitulo")} />
           <div className="news-grid">
             {getNews().slice(0, 3).map((n, i) => <NewsCard key={n.id} n={n} i={i} />)}
           </div>
-          <p className="note">{t("home.noticiasExemplo")}</p>
         </div>
       </section>
+      )}
 
       <section className="partners" aria-label={t("home.parceiros")}>
         <div className="wrap">

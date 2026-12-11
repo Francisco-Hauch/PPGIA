@@ -1,5 +1,12 @@
--- (id, slug, data ISO, tag_pt, tag_en, titulo_pt, titulo_en, resumo_pt, resumo_en, imagem, url)
+-- (id, slug, data, tag_pt, tag_en, titulo_pt, titulo_en, resumo_pt, resumo_en, imagem, url)
 INSERT INTO noticias VALUES
- (1, 'cata-canecas-47', '2026-12-12', 'Prêmio', 'Award', 'Robô Cata-Canecas encontra 47 canecas em um semestre', 'Mug-Finder Robot finds 47 mugs in one semester', 'O recorde anterior era 12. A coordenação agradece e pede que ninguém esconda mais canecas no armário.', 'The previous record was 12. The coordinator is grateful and asks that nobody hide more mugs in the cabinet.', 'img/projetos/robo-cata-canecas.svg', NULL),
- (2, 'artigo-teleoperacao-aceito', '2026-11-28', 'Publicação', 'Publication', 'Artigo sobre teleoperação é aceito em revista', 'Teleoperation paper accepted in a journal', 'Leo e Eduardo mostram como servir café a distância derramando metade — o que, segundo eles, já é um avanço.', 'Leo and Eduardo show how to serve coffee remotely spilling only half — which, they say, is already progress.', 'img/projetos/teleoperacao.svg', NULL),
- (3, 'novos-pibic', '2026-11-03', 'Grupo', 'Group', 'Grupo recebe quatro novos alunos de PIBIC', 'Group welcomes four new undergraduate researchers', 'As boas-vindas incluíram um tour pelo laboratório guiado pelo Drone Bibliotecário.', 'The welcome included a lab tour guided by the Librarian Drone.', 'img/projetos/drone-bibliotecario.svg', NULL);
+ (1, 'capitulo-lnns-2026', '2026-08-02', 'Publicação', 'Publication',
+  'Capítulo sobre detecção de celular na teleoperação de mineração', 'Chapter on mobile phone detection in mining teleoperation',
+  'Publicado na série Lecture Notes in Networks and Systems (Springer), com resultados do projeto com a Teleop.',
+  'Published in Springer''s Lecture Notes in Networks and Systems, with results from the Teleop project.',
+  'img/projetos/teleop-arquitetura.png', 'https://doi.org/10.1007/978-3-032-32023-0_50'),
+ (2, 'icit-2025', '2025-03-26', 'Conferência', 'Conference',
+  'Sistema de percepção para veículos autônomos na IEEE ICIT 2025', 'Perception system for autonomous vehicles at IEEE ICIT 2025',
+  'Fusão de YOLO e LiDAR para detectar objetos, rastrear movimento e prever trajetórias.',
+  'YOLO and LiDAR fusion to detect objects, track motion and predict trajectories.',
+  'img/projetos/cps-predicao-trajetoria.jpg', 'https://doi.org/10.1109/ICIT63637.2025.10965297');

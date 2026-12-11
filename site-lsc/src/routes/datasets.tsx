@@ -14,6 +14,13 @@ export default function Datasets() {
   return (
     <>
       <PageHero crumbs={<Breadcrumb bare items={[{ label: t("datasets.titulo") }]} />} title={t("datasets.titulo")} intro={t("datasets.intro")} count={all.length} countLabel={t("search.datasetsN")} />
+      {all.length === 0 && (
+        <div className="wrap mt48">
+          <Box title={t("datasets.titulo")} label={t("datasets.titulo")}>
+            <div className="box-note">// {t("datasets.vazio")}</div>
+          </Box>
+        </div>
+      )}
       {all.map((d, i) => {
         const project = getProjectById(d.projeto_id);
         const authors = datasetAuthors(d.id);

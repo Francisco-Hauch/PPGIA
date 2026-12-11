@@ -1,24 +1,41 @@
 -- (id, slug, nome, foto, email, lattes, orcid, github, scholar, bio_pt, bio_en, linha_id, destino_pt, destino_en)
+-- Fonte: espelho do grupo no CNPq. Fotos, bios e links pessoais: pendentes.
 INSERT INTO pesquisadores VALUES
- (1, 'coordenacao', '[Nome da coordenação]', NULL, '[e-mail]', 'http://lattes.cnpq.br/', NULL, NULL, NULL, '[Bio da coordenação.]', '[Coordinator bio.]', 1, NULL, NULL),
- (2, 'ana-exemplo', 'Ana Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 2, NULL, NULL),
- (3, 'bruno-exemplo', 'Bruno Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 1, NULL, NULL),
- (4, 'carla-exemplo', 'Carla Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 3, NULL, NULL),
- (5, 'leo-exemplo', 'Leo Exemplo', NULL, 'leo@[universidade].br', 'http://lattes.cnpq.br/', 'https://orcid.org/', 'https://github.com/', 'https://scholar.google.com/',
-  'Leo é aluno de mestrado e passa os dias tentando ensinar um braço robótico a servir café sem derramar. Antes disso, fez PIBIC contando livros em estantes com visão computacional. [Bio real em português e inglês, enviada pela pessoa.]',
-  'Leo is a master''s student who spends his days teaching a robotic arm to serve coffee without spilling it. Before that, his undergraduate research counted books on shelves with computer vision. [Real bio in Portuguese and English, sent by the person.]',
-  1, NULL, NULL),
- (6, 'eduardo-exemplo', 'Eduardo Exemplo', NULL, NULL, 'http://lattes.cnpq.br/', NULL, 'https://github.com/', NULL, 'Eduardo pesquisa controle compartilhado com retorno háptico. [Bio real.]', 'Eduardo researches shared control with haptic feedback. [Real bio.]', 1, NULL, NULL),
- (7, 'edvaldo-exemplo', 'Edvaldo Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 2, NULL, NULL),
- (8, 'diego-exemplo', 'Diego Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 3, NULL, NULL),
- (9, 'luiz-exemplo', 'Luiz Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 2, NULL, NULL),
- (10, 'elisa-exemplo', 'Elisa Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 1, NULL, NULL),
- (11, 'felipe-exemplo', 'Felipe Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 2, NULL, NULL),
- (12, 'gabi-exemplo', 'Gabi Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio real enviada pela pessoa.]', '[Bio sent by the person.]', 3, NULL, NULL),
- (13, 'joana-exemplo', 'Joana Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 2, 'Doutorado em [Universidade no exterior]', 'PhD at [University abroad]'),
- (14, 'marcos-exemplo', 'Marcos Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 1, 'Engenheiro de robótica em [Empresa]', 'Robotics engineer at [Company]'),
- (15, 'paula-exemplo', 'Paula Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 3, 'Mestrado em [Outra universidade]', 'Master''s at [Another university]'),
- (16, 'fulano-exemplo', 'Fulano Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 2, NULL, NULL),
- (17, 'ciclana-exemplo', 'Ciclana Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 2, NULL, NULL),
- (18, 'beltrano-exemplo', 'Beltrano Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 3, NULL, NULL),
- (19, 'fulana-exemplo', 'Fulana Exemplo', NULL, NULL, NULL, NULL, NULL, NULL, '[Bio.]', '[Bio.]', 3, NULL, NULL);
+ -- Coordenação
+ (1, 'marcelo-eduardo-pellenz', 'Marcelo Eduardo Pellenz', NULL, NULL, 'http://lattes.cnpq.br/6834497622047154', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (2, 'marco-antonio-simoes-teixeira', 'Marco Antonio Simões Teixeira', NULL, 'marco.simoes@pucpr.br', 'http://lattes.cnpq.br/3482274885890440', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ -- Pesquisadores colaboradores
+ (3, 'edgard-jamhour', 'Edgard Jamhour', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (4, 'luis-fernando-piardi', 'Luis Fernando Piardi', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (5, 'ricardo-cassiano-nabhen', 'Ricardo Cassiano Nabhen', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (6, 'rosana-lachowski', 'Rosana Lachowski', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (7, 'edvaldo-rodrigues-de-queiroz-junior', 'Edvaldo Rodrigues de Queiroz Junior', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ -- Doutorado
+ (8, 'celso-luiz-buiar', 'Celso Luiz Buiar', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (9, 'gustavo-andreas-gunther', 'Gustavo Andreas Günther', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 1, NULL, NULL),
+ -- Mestrado
+ (10, 'argemiro-de-oliveira-neto', 'Argemiro de Oliveira Neto', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (11, 'caio-felipe-trindade-zehnder', 'Caio Felipe Trindade Zehnder', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (12, 'eduardo-lamy-lopes', 'Eduardo Lamy Lopes', NULL, NULL, NULL, 'https://orcid.org/0009-0007-8411-6156', NULL, NULL, NULL, NULL, 1, NULL, NULL),
+ (13, 'joao-pedro-barcelos-de-assis', 'João Pedro Barcelos de Assis', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 1, NULL, NULL),
+ (14, 'leonardo-augusto-dolvitsch', 'Leonardo Augusto Dolvitsch', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (15, 'leovegilda-aparecida-de-chaves', 'Leovegilda Aparecida de Chaves', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (16, 'pedro-henrique-almeida-da-cruz', 'Pedro Henrique Almeida da Cruz', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 1, NULL, NULL),
+ -- Iniciação científica
+ (17, 'hiudy-martinhago-carvalho', 'Hiudy Martinhago Carvalho', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ -- Egressos (CNPq: datas de participação no grupo; destino pendente)
+ (18, 'carlos-marcelo-pedroso', 'Carlos Marcelo Pedroso', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (19, 'manoel-camillo-de-oliveira-penna-neto', 'Manoel Camillo de Oliveira Penna Neto', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (20, 'mauro-sergio-pereira-fonseca', 'Mauro Sergio Pereira Fonseca', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (21, 'allan-da-silva-espindola', 'Allan da Silva Espindola', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (22, 'elieser-botelho-manhas-junior', 'Elieser Botelho Manhas Junior', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (23, 'flavia-leticia-de-mattos', 'Flavia Leticia de Mattos', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (24, 'francisco-carlos-de-lima-pereira', 'Francisco Carlos de Lima Pereira', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (25, 'karine-midori-nacano', 'Karine Midori Nacano', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (26, 'manfred-heil-junior', 'Manfred Heil Junior', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (27, 'marcelo-riedi', 'Marcelo Riedi', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (28, 'marcio-luiz-ferreira-miguel', 'Márcio Luiz Ferreira Miguel', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (29, 'marcos-heyse-pereira', 'Marcos Heyse Pereira', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (30, 'mauricio-henning', 'Mauricio Henning', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (31, 'murilo-koubay-do-amaral', 'Murilo Koubay do Amaral', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+ (32, 'wagner-carlos-mariani', 'Wagner Carlos Mariani', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

@@ -1,6 +1,6 @@
 /** Mirrors data/schema.sql. Every table becomes one array (grupo is a single row). */
 export type Lang = "pt" | "en";
-export type Nivel = "coordenacao" | "pos_doc" | "doutorado" | "mestrado" | "pibic" | "colaborador";
+export type Nivel = "coordenacao" | "pos_doc" | "doutorado" | "mestrado" | "pibic" | "colaborador" | "estudante";
 export type Status = "andamento" | "concluido";
 export type TipoRepo = "ferramenta" | "guia" | "codigo_artigo";
 export type TipoPub = "periodico" | "conferencia" | "capitulo" | "tese" | "dissertacao" | "tcc" | "outro";
@@ -12,7 +12,7 @@ export interface Grupo {
   ano_fundacao: number | null; github_url: T;
   atualizado_pt: T; atualizado_en: T; tagline_pt: T; tagline_en: T;
   sobre_pt: T; sobre_en: T; missao_pt: T; missao_en: T;
-  palavras_chave_pt: T; palavras_chave_en: T; foto_hero: T; foto_equipe: T;
+  palavras_chave_pt: T; palavras_chave_en: T; foto_hero: T; foto_equipe: T; logo: T;
 }
 export interface Linha { id: number; slug: string; titulo_pt: string; titulo_en: T; descricao_pt: T; descricao_en: T; ordem: number }
 export interface Pessoa {
@@ -20,7 +20,7 @@ export interface Pessoa {
   bio_pt: T; bio_en: T; linha_id: number | null; destino_pt: T; destino_en: T;
 }
 export interface Vinculo {
-  id: number; pesquisador_id: number; nivel: Nivel; ano_entrada: number; ano_saida: number | null;
+  id: number; pesquisador_id: number; nivel: Nivel; ano_entrada: number | null; ano_saida: number | null;
   descricao_pt: T; descricao_en: T;
 }
 export interface Projeto {

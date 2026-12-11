@@ -10,8 +10,15 @@ import "@fontsource/jetbrains-mono/700.css";
 import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/lsc.css";
+import { getGroup } from "./lib/data";
 import type { Route } from "./+types/root";
 import NotFound from "./routes/not-found";
+
+/** The group logo, when set, is also the favicon. */
+export function links() {
+  const { logo } = getGroup();
+  return logo ? [{ rel: "icon", href: `${import.meta.env.BASE_URL}${logo}` }] : [];
+}
 
 export function Layout({ children }: { children: ReactNode }) {
   const { lang } = useParams();

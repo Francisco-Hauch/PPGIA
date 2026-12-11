@@ -17,7 +17,7 @@ const TABLES = [
 
 /** Columns holding a path relative to public/. */
 const IMAGE_COLUMNS: Record<string, string[]> = {
-  grupo: ["foto_hero", "foto_equipe"],
+  grupo: ["foto_hero", "foto_equipe", "logo"],
   pesquisadores: ["foto"],
   projetos: ["imagem"],
   noticias: ["imagem"],
@@ -83,10 +83,12 @@ export function buildData(opts: { schema: string; seedDir: string; publicDir: st
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+  // Tests run on a fixed example seed (tests/fixtures), so the real data can change freely.
+  const fixtures = process.argv.includes("--fixtures") || process.env.SITE_DATA === "fixtures";
   const bundle = buildData({
     schema: path.join(root, "data/schema.sql"),
-    seedDir: path.join(root, "data/seed"),
-    publicDir: path.join(root, "public"),
+    seedDir: path.join(root, fixtures ? "tests/fixtures/site/seed" : "data/seed"),
+    publicDir: path.join(root, fixtures ? "tests/fixtures/site/public" : "public"),
   });
   const outFile = path.join(root, "src/generated/data.json");
   fs.mkdirSync(path.dirname(outFile), { recursive: true });

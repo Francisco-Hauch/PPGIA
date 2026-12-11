@@ -23,6 +23,7 @@ export default function Datasets() {
         photoLabel={t("home.fotoLab")}
       />
       <div className="wrap ds-page">
+        {all.length === 0 && <p className="note">{t("datasets.vazio")}</p>}
         {all.map((d, i) => {
           const project = getProjectById(d.projeto_id);
           const authors = datasetAuthors(d.id);

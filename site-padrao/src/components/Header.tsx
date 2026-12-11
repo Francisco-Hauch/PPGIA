@@ -20,7 +20,7 @@ export function Header() {
     <header className="site-header">
       <div className="wrap">
         <Link to={href("/")} className="brand">
-          <span className="brand-mark" aria-hidden="true">GP</span>
+          {g.logo ? <img className="brand-logo" src={`${import.meta.env.BASE_URL}${g.logo}`} alt="" /> : <span className="brand-mark" aria-hidden="true">GP</span>}
           <span className="brand-text">
             <span className="brand-sigla">{g.sigla}</span>
             <span className="brand-nome">{pick(g, "nome")}</span>

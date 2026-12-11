@@ -1,22 +1,38 @@
--- autores: como aparecem na citação. Ligue os membros do grupo em publicacao_pesquisadores (na ordem de autoria).
 -- (id, slug, titulo, autores, veiculo, ano, tipo, resumo_pt, resumo_en, doi, url_pdf, url_codigo, bibtex, projeto_id)
+-- Autores e páginas conferidos no Crossref pelo DOI.
 INSERT INTO publicacoes VALUES
- (1, 'teleoperacao-latencia-variavel-2026', 'Teleoperação de braços robóticos sob latência variável', 'Leo Exemplo, Eduardo Exemplo, [Coordenação], Coautor Externo', 'Revista Brasileira de Robótica', 2026, 'periodico',
-  'Quando a rede atrasa, o operador vê o robô no passado e o café vai parar no chão. Este trabalho propõe um controlador que prevê o movimento do braço durante o atraso e reduz pela metade a quantidade de café derramado. [Resumo real da publicação, em português e inglês.]',
-  'When the network lags, the operator sees the robot in the past and the coffee ends up on the floor. This work proposes a controller that predicts the arm''s motion during the delay and halves the amount of spilled coffee. [Real abstract, in Portuguese and English.]',
-  '10.0000/exemplo.2026', 'https://example.org/exemplo2026.pdf', 'https://github.com/[org]/teleop-latencia', NULL, 1),
- (2, 'drone-le-lombadas-2026', 'Um drone que lê lombadas: detecção de livros em estantes', 'Ciclana Exemplo, Fulano Exemplo', 'Anais do Congresso de Visão', 2026, 'conferencia', NULL, NULL, '10.0000/exemplo.2026b', NULL, NULL, NULL, 2),
- (3, 'controle-compartilhado-haptico-2025', 'Controle compartilhado para teleoperação com retorno háptico', 'Eduardo Exemplo, Leo Exemplo, [Coordenação]', 'Workshop de Robótica Aplicada', 2025, 'conferencia', NULL, NULL, '10.0000/exemplo.2025', 'https://example.org/exemplo2025.pdf', 'https://github.com/[org]/teleop-haptico', NULL, 1),
- (4, 'mapeamento-canecas-2025', 'Mapeamento de canecas em ambientes acadêmicos desorganizados', 'Fulana Exemplo, Beltrano Exemplo', 'Revista de Navegação Autônoma', 2025, 'periodico', NULL, NULL, '10.0000/exemplo.2025b', 'https://example.org/canecas.pdf', 'https://github.com/[org]/cata-canecas-slam', NULL, 3),
- (5, 'robos-moveis-laboratorios-2024', 'Robôs móveis em laboratórios pequenos: um estudo de caso', 'Beltrano Exemplo, [Coordenação]', 'Dissertação de Mestrado, [Universidade]', 2024, 'dissertacao', NULL, NULL, NULL, 'https://example.org/dissertacao.pdf', NULL, NULL, 3),
- (6, 'quanto-cafe-robo-2024', 'Quanto café um robô consegue servir sem derramar?', 'Leo Exemplo, Eduardo Exemplo', 'Simpósio de Robótica Doméstica', 2024, 'conferencia', NULL, NULL, NULL, NULL, NULL, NULL, 1),
- (7, 'contando-livros-2023', 'Contando livros em estantes com visão computacional', 'Leo Exemplo, [Coordenação]', 'Relatório final de PIBIC, [Universidade]', 2023, 'tcc', NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+ (1, 'mobile-phone-detection-mining-2026', 'Mobile Phone Detection for Mining Teleoperation Safety',
+  'Eduardo Lamy Lopes, Marcelo Eduardo Pellenz, Marco Antonio Simões Teixeira',
+  'Recent Trends and Challenges in Information Systems and Technologies (Lecture Notes in Networks and Systems)', 2026, 'capitulo',
+  'Sistema inteligente para detectar o uso de telefones celulares em ambientes de mineração, contribuindo para o monitoramento da conformidade com normas de segurança.',
+  'An intelligent system that detects mobile phone use in mining environments, helping to monitor compliance with safety rules.',
+  '10.1007/978-3-032-32023-0_50', NULL, 'https://github.com/PPGIA-Sistemas-Ciberfisicos/vision-based-operator-monitoring',
+  '@incollection{lopes2026mobile,
+  author={Lopes, Eduardo Lamy and Pellenz, Marcelo Eduardo and Teixeira, Marco Antonio Simões},
+  title={Mobile Phone Detection for Mining Teleoperation Safety},
+  booktitle={Recent Trends and Challenges in Information Systems and Technologies},
+  series={Lecture Notes in Networks and Systems},
+  publisher={Springer Nature Switzerland},
+  pages={615--625},
+  year={2026},
+  doi={10.1007/978-3-032-32023-0_50}
+}', 1),
+ (2, 'perception-autonomous-vehicles-2025', 'Perception System for Autonomous Vehicles: Object Detection, Motion Tracking, and Future Position Prediction',
+  'Gustavo Andreas Günther, Pedro Henrique Almeida da Cruz, João Pedro Barcelos de Assis, Carlos N. Silla, Marcelo Eduardo Pellenz, Marco Antonio Simões Teixeira',
+  '2025 IEEE International Conference on Industrial Technology (ICIT)', 2025, 'conferencia',
+  'Sistema de fusão multissensores baseado em YOLO e LiDAR para detecção de objetos, rastreamento de movimento e previsão de trajetórias em veículos autônomos.',
+  'A YOLO and LiDAR multi-sensor fusion system for object detection, motion tracking and trajectory prediction in autonomous vehicles.',
+  '10.1109/ICIT63637.2025.10965297', NULL, NULL,
+  '@INPROCEEDINGS{10965297,
+  author={Günther, Gustavo Andreas and Almeida da Cruz, Pedro Henrique and Barcelos de Assis, João Pedro and Silla, Carlos N. and Pellenz, Marcelo Eduardo and Teixeira, Marco Antonio Simões},
+  booktitle={2025 IEEE International Conference on Industrial Technology (ICIT)},
+  title={Perception System for Autonomous Vehicles: Object Detection, Motion Tracking, and Future Position Prediction},
+  pages={1--6},
+  year={2025},
+  doi={10.1109/ICIT63637.2025.10965297}
+}', 2);
 
+-- Membros do grupo entre os autores, na ordem do artigo.
 INSERT INTO publicacao_pesquisadores VALUES
- (1, 5), (1, 6), (1, 1),
- (2, 17), (2, 16),
- (3, 6), (3, 5), (3, 1),
- (4, 19), (4, 18),
- (5, 18), (5, 1),
- (6, 5), (6, 6),
- (7, 5), (7, 1);
+ (1, 12), (1, 1), (1, 2),
+ (2, 9), (2, 16), (2, 13), (2, 1), (2, 2);

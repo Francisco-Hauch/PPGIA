@@ -44,3 +44,4 @@ a:hover { color: var(--ink); }
 .f-row { display: flex; gap: 36px; flex-wrap: wrap; }
 .site-footer a { color: var(--light); }
 .site-footer a:hover { color: #fff; }
+.brand-logo { width: 64px; height: 64px; border-radius: 999px; border: 2px solid var(--pink); object-fit: cover; flex: none; background: #fff; }

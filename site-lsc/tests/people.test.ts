@@ -26,7 +26,7 @@ describe("people", () => {
 
   it("groups by level in fixed order, names A–Z", () => {
     const g = groupByLevel();
-    expect(Object.keys(g)).toEqual(["coordenacao", "pos_doc", "doutorado", "mestrado", "pibic", "colaborador"]);
+    expect(Object.keys(g)).toEqual(["coordenacao", "pos_doc", "doutorado", "mestrado", "pibic", "colaborador", "estudante"]);
     expect(g.mestrado.map((p) => p.nome)).toEqual(["Diego Exemplo", "Eduardo Exemplo", "Edvaldo Exemplo", "Leo Exemplo"]);
   });
 });

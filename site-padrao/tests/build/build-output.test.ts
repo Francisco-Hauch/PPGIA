@@ -10,7 +10,7 @@ const client = path.join(root, "build/client");
 const read = (p: string) => fs.readFileSync(path.join(client, p), "utf8");
 
 beforeAll(() => {
-  execSync("npm run build", { cwd: root, env: { ...process.env, BASE_PATH: "/site-padrao/" }, stdio: "pipe" });
+  execSync("npm run build", { cwd: root, env: { ...process.env, BASE_PATH: "/site-padrao/", SITE_DATA: "fixtures" }, stdio: "pipe" });
 }, 180_000);
 
 describe("prerendered build", () => {

@@ -5,7 +5,7 @@ import { ProjectCard, PubRow } from "../components/cards";
 import { ExtBtnO, Pic, SectionHead, Tag } from "../components/ui";
 import { useLang } from "../i18n";
 import { getLine, getPerson, personProjects, personPubs } from "../lib/data";
-import { currentLink, lastLink, trajectory } from "../lib/people";
+import { currentLink, lastLink, periodo, trajectory } from "../lib/people";
 import type { Route } from "./+types/person";
 
 export const meta = ({ params }: Route.MetaArgs) => {
@@ -38,7 +38,7 @@ export default function Person() {
             <div className="prof-id">
               {last && (
                 <Tag acc={!!now}>
-                  {now ? `${t(`nivel.${now.nivel}`)} · ${t("person.desde")} ${now.ano_entrada}` : `${t("person.egresso")} · ${t(`nivel.${last.nivel}`)} ${last.ano_saida}`}
+                  {now ? `${t(`nivel.${now.nivel}`)}${now.ano_entrada != null ? ` · ${t("person.desde")} ${now.ano_entrada}` : ""}` : `${t("person.egresso")} · ${t(`nivel.${last.nivel}`)} ${last.ano_saida}`}
                 </Tag>
               )}
               <h1 className="rv prof-h1">{p.nome}</h1>
@@ -74,7 +74,7 @@ export default function Person() {
                         <div className="tl-body">
                           <span className="tl-head">
                             <strong>{t(`nivel.${v.nivel}`)}</strong>
-                            <span className="tl-years">{v.ano_entrada} – {v.ano_saida ?? t("common.atual")}</span>
+                            <span className="tl-years">{periodo(v, t, " – ")}</span>
                             {open && <Tag acc>{t("person.atual")}</Tag>}
                           </span>
                           {pick(v, "descricao") && <span className="muted">{pick(v, "descricao")}</span>}

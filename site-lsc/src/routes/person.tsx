@@ -5,7 +5,7 @@ import { ProjectCard, PubRow } from "../components/cards";
 import { Box, Pic, Tag } from "../components/ui";
 import { useLang } from "../i18n";
 import { getLine, getPerson, personProjects, personPubs } from "../lib/data";
-import { currentLink, lastLink, trajectory } from "../lib/people";
+import { currentLink, lastLink, periodo, trajectory } from "../lib/people";
 import type { Route } from "./+types/person";
 
 export const meta = ({ params }: Route.MetaArgs) => {
@@ -39,7 +39,7 @@ export default function Person() {
               {last && (
                 <span className="self-start">
                   <Tag acc={!!now}>
-                    {now ? `${t(`nivel.${now.nivel}`)} · ${t("person.desde")} ${now.ano_entrada}` : `${t("person.egresso")} · ${t(`nivel.${last.nivel}`)} ${last.ano_saida}`}
+                    {now ? `${t(`nivel.${now.nivel}`)}${now.ano_entrada != null ? ` · ${t("person.desde")} ${now.ano_entrada}` : ""}` : `${t("person.egresso")} · ${t(`nivel.${last.nivel}`)} ${last.ano_saida}`}
                   </Tag>
                 </span>
               )}
@@ -69,7 +69,7 @@ export default function Person() {
                       <li key={v.id} className={`row traj-row${open ? " now" : ""}`}>
                         <strong className="t20">{t(`nivel.${v.nivel}`)}</strong>
                         <span className={`k ${open ? "" : "m"}`}>
-                          <span>{v.ano_entrada} – {v.ano_saida ?? t("common.atual")}</span>
+                          <span>{periodo(v, t, " – ")}</span>
                           {open && <> · {t("person.atual")}</>}
                         </span>
                         <span className="muted t18">{pick(v, "descricao")}</span>

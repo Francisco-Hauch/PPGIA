@@ -1,9 +1,24 @@
--- tipo: ferramenta | guia | codigo_artigo. projeto_id e pesquisador_id são opcionais.
 -- (id, slug, nome, titulo_pt, titulo_en, descricao_pt, descricao_en, url, docs_url, tipo, linguagem, licenca, projeto_id, pesquisador_id)
+-- Repositórios públicos da organização github.com/PPGIA-Sistemas-Ciberfisicos.
 INSERT INTO repositorios VALUES
- (1, 'coletor-nome', '[coletor-nome]', NULL, NULL, 'Ferramenta de coleta de dados criada pelo grupo. [O que coleta, de onde e em que formato salva.]', 'Data collection tool built by the group. [What it collects, from where and in which format.]', 'https://github.com/[org]/coletor-nome', 'https://github.com/[org]/coletor-nome#readme', 'ferramenta', 'Python', 'MIT', NULL, NULL),
- (2, 'coletor-outro', '[coletor-outro]', NULL, NULL, 'Outra ferramenta de coleta. [Descrição curta, quem mantém e como rodar.]', 'Another collection tool. [Short description, maintainer and how to run it.]', 'https://github.com/[org]/coletor-outro', 'https://github.com/[org]/coletor-outro#readme', 'ferramenta', 'Python', 'GPL-3.0', NULL, NULL),
- (3, 'uso-do-cimo', 'Uso do CIMO', NULL, NULL, 'Guia e scripts de como o grupo usa o CIMO. [Explicar o que é o CIMO, para que o grupo usa e como começar.]', 'Guide and scripts on how the group uses CIMO. [Explain what CIMO is, what the group uses it for and how to start.]', 'https://github.com/[org]/uso-do-cimo', 'https://github.com/[org]/uso-do-cimo#readme', 'guia', 'Docs', 'CC BY 4.0', NULL, NULL),
- (4, 'teleop-latencia', 'teleop-latencia', 'Artigo do Leo', 'Leo''s paper', 'Código e experimentos do artigo do Leo sobre latência variável.', 'Code and experiments from Leo''s paper on variable latency.', 'https://github.com/[org]/teleop-latencia', NULL, 'codigo_artigo', 'Python', 'MIT', 1, 5),
- (5, 'teleop-haptico', 'teleop-haptico', 'Artigo do Eduardo', 'Eduardo''s paper', 'Controlador compartilhado com retorno háptico, do artigo do Eduardo.', 'Shared controller with haptic feedback, from Eduardo''s paper.', 'https://github.com/[org]/teleop-haptico', NULL, 'codigo_artigo', 'C++', 'BSD-3', 1, 6),
- (6, 'cata-canecas-slam', 'cata-canecas-slam', NULL, NULL, 'Exemplo: mapeamento a laser usado pelo Robô Cata-Canecas.', 'Example: laser mapping used by the Mug-Finder Robot.', 'https://github.com/[org]/cata-canecas-slam', NULL, 'codigo_artigo', 'C++', 'MIT', 3, 18);
+ (1, 'vision-based-operator-monitoring', 'vision-based-operator-monitoring', 'Monitoramento do operador por visão', 'Vision-based operator monitoring',
+  'Código do artigo de detecção de uso de celular para a segurança na teleoperação de mineração.', 'Code for the paper on mobile phone detection for mining teleoperation safety.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/vision-based-operator-monitoring', NULL, 'codigo_artigo', 'Python', NULL, 1, 12),
+ (2, 'tello-ros2', 'tello-ros2', 'Driver ROS 2 para drones Tello', 'ROS 2 driver for Tello drones',
+  'Driver ROS 2 para controlar e ler sensores dos drones DJI Tello.', 'ROS 2 driver to control DJI Tello drones and read their sensors.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/tello-ros2', NULL, 'ferramenta', 'C++', NULL, NULL, NULL),
+ (3, 'ros2-shared', 'ros2_shared', 'Utilitários compartilhados para ROS 2', 'Shared ROS 2 utilities',
+  'Utilitários compartilhados entre os pacotes ROS 2 do laboratório.', 'Utilities shared by the laboratory''s ROS 2 packages.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/ros2_shared', NULL, 'ferramenta', NULL, 'BSD-3-Clause', NULL, NULL),
+ (4, 'ros2-ultralytics-yolo', 'ros2_ultralytics_yolo', 'YOLO (Ultralytics) no ROS 2', 'YOLO (Ultralytics) on ROS 2',
+  'Integração dos detectores YOLO da Ultralytics com o ROS 2.', 'Integration of Ultralytics YOLO detectors with ROS 2.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/ros2_ultralytics_yolo', NULL, 'ferramenta', NULL, NULL, NULL, NULL),
+ (5, 'ros2-humble-mediapipe', 'ros2_humble_mediapipe', 'MediaPipe no ROS 2 Humble', 'MediaPipe on ROS 2 Humble',
+  'Pacote que converte o Google MediaPipe para o ROS 2 Humble: basta baixar e usar, sem converter o MediaPipe em tópicos ROS em cada aplicação.', 'Package that brings Google MediaPipe to ROS 2 Humble, ready to use without turning MediaPipe into ROS topics in every application.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/ros2_humble_mediapipe', NULL, 'ferramenta', NULL, NULL, NULL, NULL),
+ (6, 'gazebo-gz-to-ros2-simples', 'gazebo_gz_to_ros2_simples', 'Ponte simples Gazebo → ROS 2', 'Simple Gazebo → ROS 2 bridge',
+  'Exemplo simples de ligação entre o simulador Gazebo (gz) e o ROS 2.', 'A simple example connecting the Gazebo (gz) simulator to ROS 2.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/gazebo_gz_to_ros2_simples', NULL, 'guia', 'Python', NULL, NULL, NULL),
+ (7, 'livox-insta360-bag-creator', 'livox_insta360_bag_creator', 'Gravação de bags Livox + Insta360', 'Livox + Insta360 bag recording',
+  'Ambiente Docker para criar bags com o LiDAR Livox MID-360 e a câmera Insta360 X5.', 'Docker setup to record bags with the Livox MID-360 LiDAR and the Insta360 X5 camera.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/livox_insta360_bag_creator', NULL, 'ferramenta', 'Dockerfile', NULL, NULL, NULL);

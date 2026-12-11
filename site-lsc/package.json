@@ -10,7 +10,7 @@
     "typecheck": "react-router typegen && tsc --noEmit",
     "lint": "eslint .",
     "data": "tsx scripts/build-data.ts",
-    "pretest": "npm run data --silent"
+    "pretest": "npm run data --silent -- --fixtures"
   },
   "dependencies": {
     "@react-router/node": "^8.5.4",
