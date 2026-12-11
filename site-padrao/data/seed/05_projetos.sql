@@ -23,6 +23,6 @@ INSERT INTO projetos VALUES
  (6, 'projeto-6', '[Projeto 6]', '[Project 6]', '[Resumo do projeto em uma ou duas frases.]', '[Project summary in one or two sentences.]', NULL, NULL, NULL, 'concluido', 3, 2022, 0, 6);
 
 INSERT INTO projeto_pesquisadores VALUES
- (1, 1, 'Orientação', 'Advisor'), (1, 5, 'Mestrado · autor', 'Master''s · author'), (1, 6, 'Mestrado · autor', 'Master''s · author'),
+ (1, 1, 'Orientação', 'Advisor'), (1, 5, 'autor', 'author'), (1, 6, 'autor', 'author'),
  (2, 16, 'Autor', 'Author'), (2, 17, 'Autora', 'Author'),
  (3, 18, 'Autor', 'Author'), (3, 19, 'Autora', 'Author');
