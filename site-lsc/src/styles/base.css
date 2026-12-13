@@ -1,5 +1,6 @@
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Escala global: tudo (px, vw, fontes) fica 5% menor, sem mexer valor por valor. */
+html { scroll-behavior: smooth; zoom: var(--zoom); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0; color: var(--ink); font-family: var(--font-sans); font-size: 17px; line-height: 1.5;
@@ -14,7 +15,7 @@ a:hover { color: var(--ink); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .wrap { margin: 0 auto; padding: 0 var(--gutter); }
 @media (max-width: 720px) { .wrap { padding-left: 20px; padding-right: 20px; } }
-.app { min-height: 100vh; display: flex; flex-direction: column; }
+.app { min-height: calc(100vh / var(--zoom)); display: flex; flex-direction: column; }
 #conteudo { flex: 1; padding-bottom: 96px; }
 .muted { color: var(--muted); }
 .k { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--wine); }

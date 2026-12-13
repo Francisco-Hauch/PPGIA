@@ -14,4 +14,5 @@
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
   --gutter: clamp(24px, 6vw, 160px);
+  --zoom: 0.95;
 }
