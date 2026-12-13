@@ -7,6 +7,7 @@
     "build": "npm run data && react-router build && tsx scripts/postbuild.ts",
     "preview": "npx --yes serve build/client",
     "test": "vitest run",
+    "pretypecheck": "npm run data --silent",
     "typecheck": "react-router typegen && tsc --noEmit",
     "lint": "eslint .",
     "data": "tsx scripts/build-data.ts",
