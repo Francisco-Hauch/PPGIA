@@ -2,9 +2,9 @@
 node_modules/
 
 # Saídas de build e arquivos gerados
-build/
-.react-router/
-src/generated/
+/build/
+/.react-router/
+/src/generated/
 *.db
 
 # Logs e ambiente local
