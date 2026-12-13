@@ -4,3 +4,10 @@ node_modules/
 **/src/generated/
 .react-router/
 .superpowers/
+
+# Logs, ambiente local e sistema
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
