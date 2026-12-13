@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; }
-/* Escala global: tudo (px, vw, fontes) fica 5% menor, sem mexer valor por valor. */
+/* Escala global: tudo (px, vw, fontes) fica 20% menor, sem mexer valor por valor. */
 html { scroll-behavior: smooth; zoom: var(--zoom); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
