@@ -10,6 +10,7 @@ export const pt = {
   "nav.idioma": "Idioma",
   "nav.principal": "Principal",
   "nav.trilha": "Trilha",
+  "nav.menu": "Menu",
   "footer.atualizado": "Atualizado em",
   "home.conheca": "Conheça o grupo",
   "home.verProjetos": "Ver projetos",

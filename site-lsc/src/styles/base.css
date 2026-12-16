@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; }
-/* Escala global: tudo (px, vw, fontes) fica 20% menor, sem mexer valor por valor. */
+/* Escala global via --zoom (80% no desktop, 100% no celular; ver tokens.css). */
 html { scroll-behavior: smooth; zoom: var(--zoom); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
@@ -38,6 +38,31 @@ a:hover { color: var(--ink); }
 .nav .lang a { height: auto; padding: 4px 6px; font-size: 13px; }
 .lang a[aria-current="true"] { color: #fff; text-decoration: underline; text-decoration-color: var(--pink); text-underline-offset: 4px; }
 @media (max-width: 1100px) { .nav a { height: 52px; padding: 0 14px; } }
+
+/* Menu recolhível no celular. Sem JS (HTML pré-renderizado) a nav continua visível. */
+.menu-btn { display: none; }
+.menu-ic { position: relative; width: 18px; height: 2px; background: currentColor; }
+.menu-ic::before, .menu-ic::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; background: currentColor; transition: transform 0.2s var(--ease); }
+.menu-ic::before { top: -6px; }
+.menu-ic::after { top: 6px; }
+.menu-btn[aria-expanded="true"] .menu-ic { background: transparent; }
+.menu-btn[aria-expanded="true"] .menu-ic::before { transform: translateY(6px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] .menu-ic::after { transform: translateY(-6px) rotate(-45deg); }
+@media (max-width: 900px) {
+  .site-header .wrap { min-height: 60px; gap: 12px; }
+  .brand { gap: 12px; flex: 1; min-width: 0; }
+  .brand-logo, .brand-mark { width: 40px; height: 40px; }
+  .brand-nome { font-size: 16px; }
+  .brand-sub { display: none; }
+  .site-header.js-menu .menu-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border: 1px solid var(--faint); background: transparent; color: #fff; font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
+  .site-header.js-menu .menu-btn[aria-expanded="true"] { background: var(--wine); border-color: var(--wine); }
+  .site-header.js-menu .nav { display: none; }
+  .site-header.js-menu .nav.open { display: flex; flex-direction: column; width: 100%; max-height: calc(100dvh - 60px); overflow-y: auto; padding-bottom: 12px; }
+  .site-header.js-menu .nav.open > a { height: 52px; padding: 0 12px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+  .site-header.js-menu .nav.open .lang { padding: 8px 0 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+  .nav .lang a { min-width: 44px; min-height: 44px; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .menu-ic::before, .menu-ic::after { transition: none; } }
 
 /* Footer */
 .site-footer { background: var(--ink); color: var(--faint); }

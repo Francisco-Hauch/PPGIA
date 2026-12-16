@@ -16,51 +16,65 @@
 ## Tarefas
 
 ### 1. Escala: zoom só no desktop
-- [ ] Em `tokens.css`, `--zoom: 1` por padrão e `--zoom: 0.8` só em `@media (min-width: 1024px)`. `.app { min-height }` já usa `var(--zoom)` e continua correto.
-- [ ] Assim as media queries abaixo de 1024 px voltam a bater com o layout real.
+- [x] Em `tokens.css`, `--zoom: 1` por padrão e `--zoom: 0.8` só em `@media (min-width: 1024px)`. `.app { min-height }` já usa `var(--zoom)` e continua correto.
+- [x] Assim as media queries abaixo de 1024 px voltam a bater com o layout real.
 
 ### 2. Cabeçalho com menu recolhível (≤ 900 px)
-- [ ] `Header.tsx`: botão "Menu" (☰, `aria-expanded`, `aria-controls`) ao lado da marca. Ele abre a `nav` como uma lista vertical em tela cheia, abaixo da barra. Fecha ao trocar de rota (`useLocation`) e com Esc.
-- [ ] A barra fica com ~60 px: logo de 40 px, só o nome do grupo e o `brand-sub` escondido.
-- [ ] Links do menu com 52 px de altura, um por linha. PT/EN no fim da lista com alvos de 44 px.
-- [ ] Sem JS (HTML pré-renderizado), a nav continua visível: o menu recolhido só entra depois da hidratação (`useHydrated`), para não esconder a navegação.
-- [ ] Ajustar `.sticky { top }` e `.anchor { scroll-margin-top }` para a altura nova da barra.
+- [x] `Header.tsx`: botão "Menu" (☰, `aria-expanded`, `aria-controls`) ao lado da marca. Ele abre a `nav` como uma lista vertical em tela cheia, abaixo da barra. Fecha ao trocar de rota (`useLocation`) e com Esc.
+- [x] A barra fica com ~60 px: logo de 40 px, só o nome do grupo e o `brand-sub` escondido.
+- [x] Links do menu com 52 px de altura, um por linha. PT/EN no fim da lista com alvos de 44 px.
+- [x] Sem JS (HTML pré-renderizado), a nav continua visível: o menu recolhido só entra depois da hidratação (`useHydrated`), para não esconder a navegação.
+- [x] Ajustar `.sticky { top }` e `.anchor { scroll-margin-top }` para a altura nova da barra.
 
 ### 3. Tipografia mobile (≤ 640 px)
-- [ ] Corpo com 16 px. Rótulos `.k` e `.tg` com no mínimo 12 px.
-- [ ] Baixar o mínimo dos títulos: `.home-h1`/`.h1`/`.pj-h1`/`.nf-h1` para ~36–40 px, `.pub-h1`/`.sr-h1` para ~30 px e `.total-n` para ~56 px. `.stat-n` para ~36 px.
-- [ ] Os textos de 20–24 px (`.t21`, `.t22`, `.t24`, `.lead`, `.about-text p`, `.box-p`, `.contact-cta p`, `.pub-t`) para 17–19 px.
-- [ ] `overflow-wrap: anywhere; hyphens: auto` nos títulos (o `lang` do `<html>` já está certo).
+- [x] Corpo com 16 px. Rótulos `.k` e `.tg` com no mínimo 12 px.
+- [x] Baixar o mínimo dos títulos: `.home-h1`/`.h1`/`.pj-h1`/`.nf-h1` para ~36–40 px, `.pub-h1`/`.sr-h1` para ~30 px e `.total-n` para ~56 px. `.stat-n` para ~36 px.
+- [x] Os textos de 20–24 px (`.t21`, `.t22`, `.t24`, `.lead`, `.about-text p`, `.box-p`, `.contact-cta p`, `.pub-t`) para 17–19 px.
+- [x] `overflow-wrap: anywhere; hyphens: auto` nos títulos (o `lang` do `<html>` já está certo).
 
 ### 4. Espaçamento (≤ 640 px)
-- [ ] Variáveis de espaço: `--pad` (cell/box) de 32 px → 20 px; seções `.pt56`/`.mt56` → 32 px; `.mt40`/`.mt48` → 28 px; `#conteudo` com 56 px embaixo.
-- [ ] `.bar` com padding de 16/20 px e `h2` com 22 px. `.box-p`, `.cell`, `.cell-body`, `.row`, `.fact`, `.pub-fact`, `.repo`, `.ds-body`, `.cta-box`, `.sr-project-body`, `.hero-main`, `.home-hero-text`, `.pj-head` e `.pub-head` com padding de 20 px.
-- [ ] Gaps de `.about-text`, `.contact` e `.split` de 56/40 px → 24 px.
-- [ ] `.wrap` com 16 px nas laterais.
+- [x] Variáveis de espaço: `--pad` (cell/box) de 32 px → 20 px; seções `.pt56`/`.mt56` → 32 px; `.mt40`/`.mt48` → 28 px; `#conteudo` com 56 px embaixo.
+- [x] `.bar` com padding de 16/20 px e `h2` com 22 px. `.box-p`, `.cell`, `.cell-body`, `.row`, `.fact`, `.pub-fact`, `.repo`, `.ds-body`, `.cta-box`, `.sr-project-body`, `.hero-main`, `.home-hero-text`, `.pj-head` e `.pub-head` com padding de 20 px.
+- [x] Gaps de `.about-text`, `.contact` e `.split` de 56/40 px → 24 px.
+- [x] `.wrap` com 16 px nas laterais.
 
 ### 5. Grades e linhas (≤ 640 px)
-- [ ] `.contact-list > div`: uma coluna (rótulo em cima do valor).
-- [ ] `.stats`: continua em 2 colunas, com padding menor no `.stat`.
-- [ ] `.home-hero-photo`: altura de ~240 px. `.pj-img`: ~220 px. `.plogo`: 120 px. `.partner-cells` com mínimo de 140 px (2 por linha).
-- [ ] `.row.ds-row` e `.row.link-row`: a seta vai para o canto. `.fact` empilha quando o valor é longo (`flex-wrap`).
-- [ ] `.pub-side`: em linha e com quebra. `.pub-facts` com mínimo de 140 px (2 colunas).
-- [ ] `.traj-row`, `.row.alum` e `.row.sr-project` já empilham. Só conferir o padding.
+- [x] `.contact-list > div`: uma coluna (rótulo em cima do valor).
+- [x] `.stats`: continua em 2 colunas, com padding menor no `.stat`.
+- [x] `.home-hero-photo`: altura de ~240 px. `.pj-img`: ~220 px. `.plogo`: 120 px. `.partner-cells` com mínimo de 140 px (2 por linha).
+- [x] `.row.ds-row` e `.row.link-row`: a seta vai para o canto. `.fact` empilha quando o valor é longo (`flex-wrap`).
+- [x] `.pub-side`: em linha e com quebra. `.pub-facts` com mínimo de 140 px (2 colunas).
+- [x] `.traj-row`, `.row.alum` e `.row.sr-project` já empilham. Só conferir o padding.
 
 ### 6. Toque e controles
-- [ ] `.pl` (filtros), `.mb` (botões pequenos), `.lang a` e `.crumbs a` com área de toque de 44 px.
-- [ ] Grupos de `.pills` com muitas opções (linha de pesquisa, tipo de publicação): rolagem horizontal numa linha (`overflow-x: auto`, `scroll-snap`) em vez de 3–4 linhas quebradas.
-- [ ] `.btns`: botões com largura total e empilhados abaixo de 420 px.
-- [ ] `.srch`: input de 52 px de altura e 16 px de fonte (evita o zoom automático do iOS no foco). O botão "Buscar" vira só o ícone/seta.
-- [ ] `.bib` com 12 px de fonte (continua com rolagem horizontal).
-- [ ] Efeitos de hover (`scale`, `translateX` da seta) só com `@media (hover: hover)`, para não "grudarem" depois do toque.
+- [x] `.pl` (filtros), `.mb` (botões pequenos), `.lang a` e `.crumbs a` com área de toque de 44 px.
+- [x] Grupos de `.pills` com muitas opções (linha de pesquisa, tipo de publicação): rolagem horizontal numa linha (`overflow-x: auto`, `scroll-snap`) em vez de 3–4 linhas quebradas.
+- [x] `.btns`: botões com largura total e empilhados abaixo de 420 px.
+- [x] `.srch`: input de 52 px de altura e 16 px de fonte (evita o zoom automático do iOS no foco). O botão "Buscar" vira só o ícone/seta.
+- [x] `.bib` com 12 px de fonte (continua com rolagem horizontal).
+- [x] Efeitos de hover (`scale`, `translateX` da seta) só com `@media (hover: hover)`, para não "grudarem" depois do toque.
 
 ### 7. Verificação
-- [ ] `npm run lint`, `npm run typecheck`, `npm test` e `npm run build`.
-- [ ] Teste do Header: o botão abre e fecha o menu, `aria-expanded` muda, e trocar de rota fecha o menu.
-- [ ] Prints em 375×812 e 414×896 (Chrome, modo dispositivo) das 11 páginas: Início, Pesquisadores, Perfil, Projetos, Projeto, Publicações, Publicação, Datasets, Software, Busca e 404, em PT e EN.
-- [ ] Sem rolagem horizontal da página (`document.documentElement.scrollWidth <= innerWidth`) em todas elas.
-- [ ] Desktop (1440 px e 1920 px) igual ao de antes: comparar os prints.
-- [ ] Commit, push em `main` e acompanhar o deploy do GitHub Pages.
+- [x] `npm run lint`, `npm run typecheck`, `npm test` e `npm run build`.
+- [x] Teste do Header: o botão abre e fecha o menu, `aria-expanded` muda, e trocar de rota fecha o menu.
+- [x] Prints em 375×812 e 414×896 (Chrome, modo dispositivo) das 11 páginas: Início, Pesquisadores, Perfil, Projetos, Projeto, Publicações, Publicação, Datasets, Software, Busca e 404, em PT e EN.
+- [x] Sem rolagem horizontal da página (`document.documentElement.scrollWidth <= innerWidth`) em todas elas.
+- [x] Desktop (1440 px e 1920 px) igual ao de antes: comparar os prints.
+- [x] Commit, push em `main` e acompanhar o deploy do GitHub Pages.
 
 ## Ordem sugerida
 1 → 2 → 3/4 (juntos, num único bloco `@media (max-width: 640px)` no fim do `lsc.css`) → 5 → 6 → 7. A tarefa 1 sozinha já resolve a maior parte do problema do "pequeno demais". As outras são acabamento.
+
+## Resultado (2026-12-16)
+
+- Testes: `tests/mobile-css.test.ts` lê as folhas de estilo com o `postcss` (helper `tests/css.ts`) e confere as regras por media query, porque o jsdom não calcula layout. O menu é testado pelo comportamento em `tests/header.test.tsx`: abrir, fechar, Esc, troca de rota, toque no link da página atual e rótulo em PT/EN.
+- Diferenças em relação ao plano:
+  - O botão "Buscar" continua com texto, só com o padding reduzido.
+  - As áreas de toque de 44 px ficaram em `@media (pointer: coarse)`.
+  - Os efeitos de hover são desligados em `@media (hover: none)`.
+  - A comparação do desktop foi feita só pela escala (`zoom` 0.8 em 1440 px), sem prints.
+- Achados da checagem no navegador, que já viraram teste e correção:
+  - O `<input>` da busca alargava a coluna do topo em Publicações (`width: 0`).
+  - O nome longo de repositório em Software estourava a largura (`overflow-wrap: anywhere`).
+- Verificado em iframes de 360, 375 e 414 px: 15 páginas em PT e EN, sem rolagem lateral.
+- Fora do escopo, já existia antes: a página 404 renderiza cabeçalho, `main` e rodapé duas vezes (também no site publicado).

@@ -12,6 +12,7 @@ export const en: Record<DictKey, string> = {
   "nav.idioma": "Language",
   "nav.principal": "Main",
   "nav.trilha": "Breadcrumb",
+  "nav.menu": "Menu",
   "footer.atualizado": "Updated",
   "home.conheca": "Meet the group",
   "home.verProjetos": "See projects",
