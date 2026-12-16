@@ -2,8 +2,9 @@
 -- Repositórios públicos da organização github.com/PPGIA-Sistemas-Ciberfisicos.
 INSERT INTO repositorios VALUES
  (1, 'vision-based-operator-monitoring', 'vision-based-operator-monitoring', 'Monitoramento do operador por visão', 'Vision-based operator monitoring',
-  'Código do artigo de detecção de uso de celular para a segurança na teleoperação de mineração.', 'Code for the paper on mobile phone detection for mining teleoperation safety.',
-  'https://github.com/PPGIA-Sistemas-Ciberfisicos/vision-based-operator-monitoring', NULL, 'codigo_artigo', 'Python', NULL, 1, 12),
+  'Implementação original do monitoramento do operador usada na avaliação do artigo sobre segurança na teleoperação de mineração. Fluxo em cinco scripts: seleção da região do operador (ROI), classificação em cinco estados (normal, desvio de postura, mãos fora dos controles, operador ausente e celular detectado), anotação manual, métricas com matriz de confusão e validação da pose da cabeça. Inclui o estudo complementar de detecção de celular, com o modelo YOLO11 treinado.',
+  'The original operator-monitoring implementation used to evaluate the paper on mining teleoperation safety. A five-script workflow: operator region of interest (ROI) selection, classification into five states (normal, posture deviation, hands off controls, operator absent and phone detected), manual annotation, metrics with a confusion matrix, and head-pose validation. Includes the complementary mobile phone detection study, with the trained YOLO11 model.',
+  'https://github.com/PPGIA-Sistemas-Ciberfisicos/vision-based-operator-monitoring', NULL, 'codigo_artigo', 'Python', 'MIT', 1, 12),
  (2, 'tello-ros2', 'tello-ros2', 'Driver ROS 2 para drones Tello', 'ROS 2 driver for Tello drones',
   'Driver ROS 2 para controlar e ler sensores dos drones DJI Tello.', 'ROS 2 driver to control DJI Tello drones and read their sensors.',
   'https://github.com/PPGIA-Sistemas-Ciberfisicos/tello-ros2', NULL, 'ferramenta', 'C++', NULL, NULL, NULL),

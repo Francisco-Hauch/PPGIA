@@ -21,11 +21,11 @@ describe("real seed (LSC)", () => {
     expect(db.grupo.ano_fundacao).toBe(2005);
   });
 
-  it("has the four research lines, two projects and two publications", () => {
+  it("has the four research lines, four projects and two publications", () => {
     expect(db.linhas_pesquisa.map((l) => l.slug)).toEqual([
       "ia-robotica-visao", "iot", "comunicacoes-5g-6g", "software-embarcado-simulacao",
     ]);
-    expect(db.projetos).toHaveLength(2);
+    expect(db.projetos).toHaveLength(4);
     expect(db.publicacoes.map((p) => p.doi).sort()).toEqual(["10.1007/978-3-032-32023-0_50", "10.1109/ICIT63637.2025.10965297"]);
   });
 
