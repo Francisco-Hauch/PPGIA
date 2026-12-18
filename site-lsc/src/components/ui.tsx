@@ -1,4 +1,4 @@
-/** LSC building blocks: bordered boxes with a dark title bar, cell grids, square buttons. */
+/** LSC building blocks: titled sections over light rounded boxes, card grids, buttons. */
 import { useId, type ReactNode } from "react";
 import { Link } from "react-router";
 
@@ -29,21 +29,27 @@ export const XB2 = ({ href, children, className = "" }: BtnProps & { href: strin
 );
 
 /**
- * Section box: dark `.bar` with the h2, an optional link or side note, then the content.
- * `label` overrides the accessible name of the region (defaults to the h2).
+ * Section: a loose title (`.bar`: small wine kicker + large h2, optional link or side note)
+ * above a light `.box` holding the content.
+ * `label` overrides the accessible name of the region (defaults to the h2); when it differs
+ * from the title it also becomes the kicker, unless `kicker` is given.
  */
-export function Box({ title, label, link, side, id, className = "", children, mono = false }: {
-  title: ReactNode; label?: string; link?: { to: string; label: string }; side?: ReactNode; id?: string; className?: string; children: ReactNode; mono?: boolean;
+export function Box({ title, label, kicker, link, side, id, className = "", children, mono = false }: {
+  title: ReactNode; label?: string; kicker?: string; link?: { to: string; label: string }; side?: ReactNode; id?: string; className?: string; children: ReactNode; mono?: boolean;
 }) {
   const hid = useId();
+  const kick = kicker ?? (label && label !== title ? label : undefined);
   return (
-    <section id={id} className={`box ${className}`} aria-label={label} aria-labelledby={label ? undefined : hid}>
+    <section id={id} className={`sec ${className}`} aria-label={label} aria-labelledby={label ? undefined : hid}>
       <div className="bar">
-        <h2 id={hid} className={mono ? "mono" : undefined}>{title}</h2>
+        <div className="bar-t">
+          {kick && <span className="k" aria-hidden="true">// {kick.toLowerCase()}</span>}
+          <h2 id={hid} className={mono ? "mono" : undefined}>{title}</h2>
+        </div>
         {link && <Link to={link.to}>{link.label} →</Link>}
         {side}
       </div>
-      {children}
+      <div className="box">{children}</div>
     </section>
   );
 }

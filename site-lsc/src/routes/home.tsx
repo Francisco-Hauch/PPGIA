@@ -69,7 +69,7 @@ export default function Home() {
       </div>
 
       <div className="wrap mt56">
-        <Box title={t("home.sobreTitulo")} link={{ to: href("/pesquisadores"), label: t("home.conhecaEquipe") }} id="sobre" className="rv">
+        <Box title={t("home.sobreTitulo")} kicker={t("home.sobre")} link={{ to: href("/pesquisadores"), label: t("home.conhecaEquipe") }} id="sobre" className="rv">
           <div className="about-text">
             <p>{p1}</p>
             {pRest.length > 0 ? pRest.map((x, i) => <p key={i} className="muted">{x}</p>) : g.foto_equipe ? <Pic src={g.foto_equipe} label={t("home.fotoEquipe")} ratio="4 / 3" /> : null}
@@ -89,7 +89,7 @@ export default function Home() {
 
       {getNews().length > 0 && (
       <div className="wrap mt56">
-        <Box title={t("home.noticias")} label={t("home.noticias")} className="rv">
+        <Box title={t("home.noticiasTitulo")} label={t("home.noticias")} className="rv">
           <div className="cells news-cells">
             {getNews().slice(0, 3).map((n, i) => <NewsCard key={n.id} n={n} i={i} />)}
           </div>

@@ -36,11 +36,19 @@ export function Header() {
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, [open]);
+  // Translucent bar once the page scrolls.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   // GitHub Pages serves /pt/ for /pt; NavLink's `end` would miss the home link with the trailing slash.
   const atHome = pathname.replace(/\/+$/, "") === href("/");
   const cls = (path: string) => ({ isActive }: { isActive: boolean }) => ((path === "/" ? atHome : isActive) ? "on" : "");
   return (
-    <header className={hydrated ? "site-header js-menu" : "site-header"}>
+    <header className={["site-header", hydrated && "js-menu", scrolled && "scrolled"].filter(Boolean).join(" ")}>
       <div className="wrap">
         <Link to={href("/")} className="brand">
           {g.logo ? <img className="brand-logo" src={`${import.meta.env.BASE_URL}${g.logo}`} alt="" /> : <span className="brand-mark" aria-hidden="true">{g.sigla.replace(/[[\]]/g, "").slice(0, 3)}</span>}

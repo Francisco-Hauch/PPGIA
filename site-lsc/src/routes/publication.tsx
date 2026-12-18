@@ -99,7 +99,7 @@ export default function PublicationPage() {
                 <p className="box-p">{pick(p, "resumo")}</p>
               </Box>
             )}
-            <Box title={t("pub.comoCitar")} id="bibtex" side={<span className="on-dark"><CiteButtons p={p} copyLabel={t("common.copiar")} /></span>}>
+            <Box title={t("pub.comoCitar")} id="bibtex" side={<CiteButtons p={p} copyLabel={t("common.copiar")} />}>
               <pre className="bib">{toBibtex(p)}</pre>
             </Box>
           </div>

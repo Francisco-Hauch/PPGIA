@@ -63,8 +63,8 @@ describe("mobile: tipografia", () => {
     },
   );
 
-  it("barra de título menor", () => {
-    expect(decl(".bar h2", "font-size", PHONE)).toBe("22px");
+  it("título de seção menor", () => {
+    expect(decl(".bar h2", "font-size", PHONE)).toBe("26px");
   });
 });
 
@@ -82,8 +82,8 @@ describe("mobile: espaçamento", () => {
     },
   );
 
-  it("barra com padding 16/20", () => {
-    expect(decl(".bar", "padding", PHONE)).toBe("16px 20px");
+  it("título de seção solto, só com respiro embaixo", () => {
+    expect(decl(".bar", "padding", PHONE)).toBe("0 2px 14px");
   });
 
   it.each([
@@ -171,8 +171,7 @@ describe("mobile: toque e controles", () => {
   it("botões principais empilhados e com largura total em telas estreitas", () => {
     expect(decl(".btns > *", "flex", "(max-width: 420px)")).toBe("1 1 100%");
     expect(decl(".btns > *", "justify-content", "(max-width: 420px)")).toBe("center");
-    expect(decl(".btns > * + *", "margin-left", "(max-width: 420px)")).toBe("0");
-    expect(decl(".btns > * + *", "margin-top", "(max-width: 420px)")).toBe("-1px");
+    expect(decl(".btns", "gap")).toBe("12px");
   });
 
   it("busca com campo de 52px e botão mais estreito", () => {
