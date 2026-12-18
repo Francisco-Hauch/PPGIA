@@ -28,4 +28,5 @@ A main focus is real-time control and autonomous navigation of robots, combining
   'To study and design cyber-physical systems that bring together computing, sensors and actuators to interact with the physical world, in industry, agriculture and smart cities.',
   'sistemas ciberfísicos, robótica móvel, visão computacional, IoT, 5G/6G',
   'cyber-physical systems, mobile robotics, computer vision, IoT, 5G/6G',
-  NULL, NULL, 'img/logo-lsc.png');
+  -- Foto provisória (img/grupo/equipe.avif) até chegar a foto oficial da equipe.
+  'img/grupo/equipe.avif', 'img/grupo/equipe.avif', 'img/logo-lsc.png');
